@@ -264,25 +264,25 @@ io.interactive()</code></pre>
 <p><code>clone</code> 时</p>
 <p>入口：<strong>__destruct()</strong></p>
 <p><strong>$this -&gt;name</strong> <strong>读取当前这个对象的 </strong><code>name</code><strong> 属性</strong></p>
-<p><a class="fig" href="../assets/images/CTF2--26.10.20-pwn-web/local-001-349edc91c3.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.20-pwn-web/local-001-349edc91c3.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a><br><a class="fig" href="../assets/images/CTF2--26.10.20-pwn-web/029-72f4bdd4c4.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.20-pwn-web/029-72f4bdd4c4.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/CTF2--26.10.20-pwn-web/029-72f4bdd4c4.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.20-pwn-web/029-72f4bdd4c4.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p><code>$this</code> 指的是<strong>正在执行这个方法的那个对象实例</strong>。</p>
 <p>利用__destruct()中的$this-&gt;name，把某个对象的name属性修改为对象触发__toString()</p>
 <p>接下来看到</p>
-<p><a class="fig" href="../assets/images/CTF2--26.10.20-pwn-web/local-002-02d54672c8.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.20-pwn-web/local-002-02d54672c8.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a><br><a class="fig" href="../assets/images/CTF2--26.10.20-pwn-web/030-100b255b2c.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.20-pwn-web/030-100b255b2c.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/CTF2--26.10.20-pwn-web/030-100b255b2c.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.20-pwn-web/030-100b255b2c.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>分两层分析</p>
 <p><code>$this-&gt;obj</code>：读取当前对象的 <code>obj</code> 属性。</p>
 <p><code>-&gt;check(...)</code>：<strong>在这个 </strong><code>obj</code><strong> 对象上，调用一个叫 </strong><code>check</code><strong> 的方法</strong>，参数是 <code>$this-&gt;var</code></p>
 <p>这里知道了check是一个方法，那么调用不存在方法，就会触发__call</p>
-<p><a class="fig" href="../assets/images/CTF2--26.10.20-pwn-web/local-003-ee44cc2e5c.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.20-pwn-web/local-003-ee44cc2e5c.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a><br><a class="fig" href="../assets/images/CTF2--26.10.20-pwn-web/031-40d9fe5c98.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.20-pwn-web/031-40d9fe5c98.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/CTF2--26.10.20-pwn-web/031-40d9fe5c98.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.20-pwn-web/031-40d9fe5c98.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>这里很明显是__call到 __clone</p>
-<p><a class="fig" href="../assets/images/CTF2--26.10.20-pwn-web/local-004-695e3ab4e9.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.20-pwn-web/local-004-695e3ab4e9.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a><br><a class="fig" href="../assets/images/CTF2--26.10.20-pwn-web/032-37dd0d1621.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.20-pwn-web/032-37dd0d1621.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/CTF2--26.10.20-pwn-web/032-37dd0d1621.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.20-pwn-web/032-37dd0d1621.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>__clone到 __isset</p>
-<p><a class="fig" href="../assets/images/CTF2--26.10.20-pwn-web/local-005-39d089b686.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.20-pwn-web/local-005-39d089b686.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a><br><a class="fig" href="../assets/images/CTF2--26.10.20-pwn-web/033-2e7ae67d01.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.20-pwn-web/033-2e7ae67d01.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/CTF2--26.10.20-pwn-web/033-2e7ae67d01.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.20-pwn-web/033-2e7ae67d01.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>这里观察代码</p>
 <p>($this-&gt;func)();</p>
 <p>注意到后面的()，说明把<strong>$this-&gt;func</strong>这一部分当作函数了</p>
 <p>就调用到了最后的__invoke()</p>
-<p><a class="fig" href="../assets/images/CTF2--26.10.20-pwn-web/local-006-a4a0c84b20.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.20-pwn-web/local-006-a4a0c84b20.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a><br><a class="fig" href="../assets/images/CTF2--26.10.20-pwn-web/034-a53bdd2366.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.20-pwn-web/034-a53bdd2366.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/CTF2--26.10.20-pwn-web/034-a53bdd2366.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.20-pwn-web/034-a53bdd2366.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>只明白了链条，还是没懂为什么要这样构造</p>
 <p>贴脚本和输出</p>
 <pre data-lang="python"><code>&lt;?php
@@ -341,7 +341,7 @@ echo urlencode(serialize($A)), "\n";</code></pre>
         <a class="tag" href="../archive.html#tag-PWN">PWN</a><a class="tag" href="../archive.html#tag-WEB">WEB</a>
       </div>
 
-      <p class="post-stats"><span><b>3,946</b> 字 · 本文</span><span><b>43</b> 篇 · <b>184,095</b> 字 · 全站</span></p>
+      <p class="post-stats"><span><b>3,946</b> 字 · 本文</span><span><b>43</b> 篇 · <b>183,758</b> 字 · 全站</span></p>
 
     </article>
 

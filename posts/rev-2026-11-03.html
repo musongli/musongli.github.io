@@ -44,8 +44,8 @@
         <div class="meta">
           <span>2026.11.03</span><span>·</span>
           <span>课程笔记</span><span>·</span>
-          <span>4 分钟</span><span>·</span>
-          <span>1797 字</span>
+          <span>3 分钟</span><span>·</span>
+          <span>1460 字</span>
         </div>
         <h1>26.11.3 · 11 月 3 日</h1>
         <p class="dek">MISP</p>
@@ -66,15 +66,6 @@
 <p>这里其实扫描出来了两个部分，一个是固件头，lzma格式，第二个部分就是固件的本身，也就是这个文件系统</p>
 <p>进入文件夹，发现解压出来的文件系统和linux操作系统没有区别</p>
 <h3 id="s2">MISP</h3>
-<p>在目前主流的iot设备当中，支持整个iot运行的并不是一个程序，而是有多个程序构成的一个完整的文件系统，我们把打包的这个文件系统，称之为固件</p>
-<p>在拿到一个固件之后，我们要做的第一件事情就是解压，固件有非常多的压缩方式，但是我们一般不会深究每一种压缩方式和各自的不同，对我们研究人员来说，只需要知道这是一个固件就可以，因为我们会利用万能的解压工具，binwalk</p>
-<p><a class="fig" href="../assets/images/%E4%BA%A7%E4%B8%9A%E7%8F%AD%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0--%E9%80%86%E5%90%91%E4%B8%8E%E4%BA%8C%E8%BF%9B%E5%88%B6--26.11.3/003-c7ea8bd077.png" title="点击看大图"><img src="../assets/images/%E4%BA%A7%E4%B8%9A%E7%8F%AD%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0--%E9%80%86%E5%90%91%E4%B8%8E%E4%BA%8C%E8%BF%9B%E5%88%B6--26.11.3/003-c7ea8bd077.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
-<p>在终端输入</p>
-<pre data-lang="shell"><code> binwalk -e DCS-935L_A1_FW_1.09.02_r3952.bin</code></pre>
-<p><a class="fig" href="../assets/images/%E4%BA%A7%E4%B8%9A%E7%8F%AD%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0--%E9%80%86%E5%90%91%E4%B8%8E%E4%BA%8C%E8%BF%9B%E5%88%B6--26.11.3/004-ab2f94b2b7.png" title="点击看大图"><img src="../assets/images/%E4%BA%A7%E4%B8%9A%E7%8F%AD%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0--%E9%80%86%E5%90%91%E4%B8%8E%E4%BA%8C%E8%BF%9B%E5%88%B6--26.11.3/004-ab2f94b2b7.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
-<p>binwalk会自动帮我们分析固件的情况，并且解压出来</p>
-<p>这里其实扫描出来了两个部分，一个是固件头，lzma格式，第二个部分就是固件的本身，也就是这个文件系统</p>
-<p>进入文件夹，发现解压出来的文件系统和linux操作系统没有区别</p>
 <p>mips架构在程序最开始的是使用sw语句去保存返回地址（也就是ra寄存器）</p>
 <p><a class="fig" href="../assets/images/%E4%BA%A7%E4%B8%9A%E7%8F%AD%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0--%E9%80%86%E5%90%91%E4%B8%8E%E4%BA%8C%E8%BF%9B%E5%88%B6--26.11.3/005-8aacff9da1.png" title="点击看大图"><img src="../assets/images/%E4%BA%A7%E4%B8%9A%E7%8F%AD%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0--%E9%80%86%E5%90%91%E4%B8%8E%E4%BA%8C%E8%BF%9B%E5%88%B6--26.11.3/005-8aacff9da1.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>这时候其实是ra通过sw(store word)去保存到栈上</p>
@@ -172,7 +163,7 @@ io.interactive()
         <a class="tag" href="../archive.html#tag-REVERSE">REVERSE</a><a class="tag" href="../archive.html#tag-%E8%AF%BE%E5%A0%82%E7%AC%94%E8%AE%B0">课堂笔记</a><a class="tag" href="../archive.html#tag-PWN">PWN</a>
       </div>
 
-      <p class="post-stats"><span><b>1,797</b> 字 · 本文</span><span><b>43</b> 篇 · <b>183,763</b> 字 · 全站</span></p>
+      <p class="post-stats"><span><b>1,460</b> 字 · 本文</span><span><b>43</b> 篇 · <b>183,758</b> 字 · 全站</span></p>
 
     </article>
 

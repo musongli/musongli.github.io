@@ -107,9 +107,9 @@
 <p>密文表在 <code>.rdata:0x4032A8</code>，正好 192 个字符：</p>
 <pre data-lang="text"><code>20c1LOP2FnBOCMhPbCdtXTHmpgoK7g1sPN0KCcaBs3sWx/5Bob1t6IJaahW6SUGpTW11DmhJGeTj3UCSPCOZYaLw9qmg80kN56XF+dNhBYlfKbWqwSKJl+zTBvH0yBLDy7nwJ1W/SeBW+LaUV1Dq4FRnogzD5FOHNknyfyMerA3o5lgRq03f2M5C7ixuJ6WK</code></pre>
 <p><a class="fig" href="../assets/images/产业班课程笔记--逆向与二进制--re期末wp/001-60e952126f.png" title="点击看大图"><img src="../assets/images/产业班课程笔记--逆向与二进制--re期末wp/001-60e952126f.png" alt="若无月截图 1" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1795587991355-5d2e4dc9-086a-4f7e-be81-8909f886b0e5.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1795587991355-5d2e4dc9-086a-4f7e-be81-8909f886b0e5.png" alt="若无月截图 2" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/产业班课程笔记--逆向与二进制--re期末wp/002-f6714dc987.png" title="点击看大图"><img src="../assets/images/产业班课程笔记--逆向与二进制--re期末wp/002-f6714dc987.png" alt="若无月截图 2" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>直接 base64 解码得到乱码——题目所说“base64 is trap”。</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1795588018104-8d5376f5-566b-47bf-861d-98ec02e90b29.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1795588018104-8d5376f5-566b-47bf-861d-98ec02e90b29.png" alt="若无月截图 3" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/产业班课程笔记--逆向与二进制--re期末wp/003-91d56e8cbd.png" title="点击看大图"><img src="../assets/images/产业班课程笔记--逆向与二进制--re期末wp/003-91d56e8cbd.png" alt="若无月截图 3" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <h5 id="s7">1/192 的含义</h5>
 <p><code>sub_401160</code> 取密文字符的下标是：</p>
 <pre data-lang="c"><code>seed = rand();                 // srand(time(NULL)) 之后
@@ -188,20 +188,20 @@ if __name__ == "__main__":
 <ul><li><strong>比赛/来源</strong>：ctfshow · baby 杯（REVERSE）</li><li><strong>附件</strong>：<code>baby_gay.elf</code>（x86-64 ELF，not stripped，8896 字节）</li><li><strong>Flag</strong>：<code>ctfshow{76720c5adee75ce9c7779500893fb648}</code></li></ul>
 <hr>
 <h4 id="s11">一、文件信息</h4>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1795588513192-de4a7f03-4e9c-4a72-895c-3ef7e2e073ec.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1795588513192-de4a7f03-4e9c-4a72-895c-3ef7e2e073ec.png" alt="文件信息" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/产业班课程笔记--逆向与二进制--re期末wp/004-181d7af13f.png" title="点击看大图"><img src="../assets/images/产业班课程笔记--逆向与二进制--re期末wp/004-181d7af13f.png" alt="文件信息" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p><code>not stripped</code> 意味着符号表还在，可以直接看到函数名，省掉找入口的时间：</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1795588585947-17e95add-0204-4066-a8c1-589ad9ab3447.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1795588585947-17e95add-0204-4066-a8c1-589ad9ab3447.png" alt="符号表" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/产业班课程笔记--逆向与二进制--re期末wp/005-0aa210ba7e.png" title="点击看大图"><img src="../assets/images/产业班课程笔记--逆向与二进制--re期末wp/005-0aa210ba7e.png" alt="符号表" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p><code>verifyPwd</code> 这个函数名已经把思路点明了：题目就是校验密码，通过后给出进一步信息。</p>
 <h4 id="s12">二、静态分析</h4>
 <h5 id="s13">2.1 先看字符串</h5>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1795588726429-85816ae6-11aa-46c8-bf50-4710f3d93e94.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1795588726429-85816ae6-11aa-46c8-bf50-4710f3d93e94.png" alt="字符串 1" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1795588742747-04380e20-92ca-4528-b78a-ef9542e9f52f.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1795588742747-04380e20-92ca-4528-b78a-ef9542e9f52f.png" alt="字符串 2" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/产业班课程笔记--逆向与二进制--re期末wp/006-6365d4b674.png" title="点击看大图"><img src="../assets/images/产业班课程笔记--逆向与二进制--re期末wp/006-6365d4b674.png" alt="字符串 1" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/产业班课程笔记--逆向与二进制--re期末wp/007-6798dfd5df.png" title="点击看大图"><img src="../assets/images/产业班课程笔记--逆向与二进制--re期末wp/007-6798dfd5df.png" alt="字符串 2" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>三处关键信息：</p>
 <ol><li><code>ZGFuaXU=</code> —— 一截 base64，解出来是 <code>daniu</code>；</li><li><code>please input your password:</code> —— 提示语；</li><li>长长的一行里，<code>important information:</code> 后面跟的 <code>Gif4...rQ=</code> 是另一个 base64，也就是“通关后送给你的重要信息”。</li></ol>
 <h5 id="s14">2.2 反汇编 verifyPwd</h5>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1795588800510-79d42c20-5d0a-438a-bbce-018f922e3e84.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1795588800510-79d42c20-5d0a-438a-bbce-018f922e3e84.png" alt="verifyPwd 反汇编" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/产业班课程笔记--逆向与二进制--re期末wp/008-40cb86ec30.png" title="点击看大图"><img src="../assets/images/产业班课程笔记--逆向与二进制--re期末wp/008-40cb86ec30.png" alt="verifyPwd 反汇编" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>核心只有几行：</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1795588782680-0b06d6ef-dc2e-4df7-9d05-a1899c154b4f.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1795588782680-0b06d6ef-dc2e-4df7-9d05-a1899c154b4f.png" alt="verifyPwd 核心" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/产业班课程笔记--逆向与二进制--re期末wp/009-561677a485.png" title="点击看大图"><img src="../assets/images/产业班课程笔记--逆向与二进制--re期末wp/009-561677a485.png" alt="verifyPwd 核心" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <pre data-lang="asm"><code>8dd: lea    rdi,[rip+0x195]     # a79 -&gt; "ZGFuaXU="
 8e4: call   strcmp@plt
 8e9: mov    [rbp-0x4],eax
@@ -210,7 +210,7 @@ if __name__ == "__main__":
 <p>结论：</p>
 <p><strong>第一个坑</strong>：程序比较的是字符串字面量 <code>ZGFuaXU=</code>，不是它 base64 解码后的 <code>daniu</code>。直接输入 <code>daniu</code> 反而通不过。</p>
 <h5 id="s15">2.3 看 main 的成功分支</h5>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1795588914720-d9630288-9b4b-4dc2-a91b-21e1fb1f615f.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1795588914720-d9630288-9b4b-4dc2-a91b-21e1fb1f615f.png" alt="main 成功分支" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/产业班课程笔记--逆向与二进制--re期末wp/010-01bcce53ff.png" title="点击看大图"><img src="../assets/images/产业班课程笔记--逆向与二进制--re期末wp/010-01bcce53ff.png" alt="main 成功分支" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <pre data-lang="asm"><code>940: call   verifyPwd
 945: mov    [rbp-0x411],al
 94b: cmp    BYTE PTR [rbp-0x411],0
@@ -330,12 +330,12 @@ print("=" * 60)</code></pre>
 <ul><li><strong>比赛/来源</strong>：ctfshow · 大吉大利杯（REVERSE）</li><li><strong>附件</strong>：<code>re_anniu.exe</code>（PE32 GUI，802816 字节）、<code>anniu_game.png</code>（程序界面截图）</li><li><strong>Flag</strong>：<code>flag{huiseanniuyeyoukexing}</code></li></ul>
 <hr>
 <h4 id="s26">一、题目长什么样</h4>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1795655862351-7a51c4b3-fb64-4d3b-a81f-226e078028c0.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1795655862351-7a51c4b3-fb64-4d3b-a81f-226e078028c0.png" alt="anniu_game.png" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/产业班课程笔记--逆向与二进制--re期末wp/011-460956a5d4.png" title="点击看大图"><img src="../assets/images/产业班课程笔记--逆向与二进制--re期末wp/011-460956a5d4.png" alt="anniu_game.png" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p><code>anniu_game.png</code> 就是程序运行后的界面：</p>
 <ul><li>左侧是一张天线宝宝截图，底部写着“就是想嘲笑你”；</li><li>右侧文字：“这有一个按钮，但是你不能点，你说你气不气？”；</li><li>下方是一个 <code>flag</code> 按钮，<strong>灰色（disabled 状态）</strong>。</li></ul>
 <p>也就是说，题目故意把按钮置灰，正常的鼠标点击不会触发它。目标是绕过这个限制，让按钮的点击事件执行，从而弹出 flag。</p>
 <h4 id="s27">二、文件与框架识别</h4>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1795655912276-f4ff7a3c-119f-4715-ad6b-a01b7194a676.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1795655912276-f4ff7a3c-119f-4715-ad6b-a01b7194a676.png" alt="文件与框架识别" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/产业班课程笔记--逆向与二进制--re期末wp/012-fa8f165f31.png" title="点击看大图"><img src="../assets/images/产业班课程笔记--逆向与二进制--re期末wp/012-fa8f165f31.png" alt="文件与框架识别" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>关键字符串：</p>
 <pre data-lang="bash"><code>$ strings -a -n 4 re_anniu.exe | grep -iE 'WTWindow|flag|Button|CButton|CStatic'
 Button
@@ -343,7 +343,7 @@ flag
 CButton
 CStatic
 WTWindow</code></pre>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1795656012035-44e0f2eb-245b-48c3-ac77-bd79ef12d900.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1795656012035-44e0f2eb-245b-48c3-ac77-bd79ef12d900.png" alt="关键字符串" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/产业班课程笔记--逆向与二进制--re期末wp/013-9632d3830d.png" title="点击看大图"><img src="../assets/images/产业班课程笔记--逆向与二进制--re期末wp/013-9632d3830d.png" alt="关键字符串" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>再结合数据段里的 GBK 字符串：</p>
 <ul><li><code>系统核心支持库</code>（0x80788）</li><li><code>窗口</code>（0x812d8）</li><li><code>按钮</code>（0x818ed）</li></ul>
 <p>这些是 <strong>易语言（EPL）</strong> 程序的典型特征：<code>WTWindow</code> 是易语言的窗口类名，<code>CButton</code> / <code>CStatic</code> 是它的控件类，<code>系统核心支持库</code> 是 krnln 运行库标识。</p>
@@ -414,8 +414,8 @@ strings -n 8 EasyTea.exe | grep -iE 'flag|input|num'</code></pre>
 oh!Your flag is %s
 please Input your num!
 num%d</code></pre>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1795616052178-119c5376-980d-402c-a1bd-319d8fb4c3e1.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1795616052178-119c5376-980d-402c-a1bd-319d8fb4c3e1.png" alt="EasyTea 截图 1" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1795616039435-1c2ceebf-50fd-4aa2-9fbe-4544a95e47f2.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1795616039435-1c2ceebf-50fd-4aa2-9fbe-4544a95e47f2.png" alt="EasyTea 截图 2" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/产业班课程笔记--逆向与二进制--re期末wp/014-24bf427954.png" title="点击看大图"><img src="../assets/images/产业班课程笔记--逆向与二进制--re期末wp/014-24bf427954.png" alt="EasyTea 截图 1" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/产业班课程笔记--逆向与二进制--re期末wp/015-5fc48e4c17.png" title="点击看大图"><img src="../assets/images/产业班课程笔记--逆向与二进制--re期末wp/015-5fc48e4c17.png" alt="EasyTea 截图 2" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>程序会打印 <code>num0</code> ~ <code>num7</code>，然后要你输入 8 个数字（<code>%x</code> 十六进制读入），  <br>最后打印 <code>oh!Your flag is %s</code>。</p>
 <h4 id="s37">2. 找 main</h4>
 <p>用 r2 找字符串引用：</p>
@@ -427,11 +427,11 @@ num%d</code></pre>
 ; 循环读 8 个 %x 到 [ebp-0x20 + i*4]
 401221: call scanf                 ; scanf("%x", &amp;buf[i])
 401233: mov [edx*4+0x42aef0], ecx  ; 同时存进全局数组 0x42aef0</code></pre>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1795616112491-37debde1-7e56-48d0-9325-b81ff8add9ba.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1795616112491-37debde1-7e56-48d0-9325-b81ff8add9ba.png" alt="main 截图 1" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1795616138446-d32712a6-8334-467b-b129-5ecbfa8c11e7.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1795616138446-d32712a6-8334-467b-b129-5ecbfa8c11e7.png" alt="main 截图 2" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/产业班课程笔记--逆向与二进制--re期末wp/016-2445031042.png" title="点击看大图"><img src="../assets/images/产业班课程笔记--逆向与二进制--re期末wp/016-2445031042.png" alt="main 截图 1" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/产业班课程笔记--逆向与二进制--re期末wp/017-6ed80c9992.png" title="点击看大图"><img src="../assets/images/产业班课程笔记--逆向与二进制--re期末wp/017-6ed80c9992.png" alt="main 截图 2" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>读到 8 个数后：</p>
 <pre data-lang="asm"><code>40124e: ljmp 0x33:0x401258         ← 注意：远跳转，选择子 0x33</code></pre>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1795616208116-635955b6-2412-482b-9727-43b4183639ab.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1795616208116-635955b6-2412-482b-9727-43b4183639ab.png" alt="远跳转" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/产业班课程笔记--逆向与二进制--re期末wp/018-3fc4ded0c8.png" title="点击看大图"><img src="../assets/images/产业班课程笔记--逆向与二进制--re期末wp/018-3fc4ded0c8.png" alt="远跳转" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>紧接着就是一段“看不到正文”的代码。这是第一个坑。</p>
 <h4 id="s38">3. 混乱的跳转（反反汇编）</h4>
 <p><code>ea 58 12 40 00 33 00</code> 是 <code>ljmp 0033:00401258</code>。跳到 <code>0x401258</code> 后：</p>
@@ -584,7 +584,7 @@ print(b''.join(x.to_bytes(4, 'little') for x in v))</code></pre>
 <h4 id="s46">分析过程</h4>
 <ol><li><code>readme.exe</code> 是 64 位 PE，<code>.rdata</code> 中含大量 exe4j 字符串：  </li></ol>
 <p>   <code>com/exe4j/runtime/WinLauncher</code>、<code>exe4j.tempDir</code>、<code>i4jruntime.jar</code>、  <br>   <code>show.ctf.ybb.Main</code> 等。说明它是 exe4j 打包的 Java 程序，真正的逻辑在 JAR 里。</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1795614526485-e249be78-ff47-42dd-af0e-3398ab7ca59b.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1795614526485-e249be78-ff47-42dd-af0e-3398ab7ca59b.png" alt="readme.exe 字符串" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/产业班课程笔记--逆向与二进制--re期末wp/019-47a81492d6.png" title="点击看大图"><img src="../assets/images/产业班课程笔记--逆向与二进制--re期末wp/019-47a81492d6.png" alt="readme.exe 字符串" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <ol><li>exe4j 会把附加数据整体 <strong>XOR 0x88</strong>。把整个 exe 逐字节异或 <code>0x88</code> 后，  </li></ol>
 <p>   可以搜到两个完整 ZIP：</p>
 <table><thead><tr><th>偏移（XOR 后）</th><th>内容</th></tr></thead><tbody><tr><td><code>0x4D51B</code></td><td><code>exe4jlib.jar</code>（exe4j 运行时）</td></tr><tr><td><code>0x6D531</code></td><td><code>readme.jar</code>（题目本体）</td></tr></tbody></table>
@@ -695,7 +695,7 @@ if __name__ == "__main__":
         <a class="tag" href="../archive.html#tag-CTF">CTF</a><a class="tag" href="../archive.html#tag-%E8%AF%BE%E5%A0%82%E7%AC%94%E8%AE%B0">课堂笔记</a><a class="tag" href="../archive.html#tag-REVERSE">REVERSE</a>
       </div>
 
-      <p class="post-stats"><span><b>16,381</b> 字 · 本文</span><span><b>43</b> 篇 · <b>183,763</b> 字 · 全站</span></p>
+      <p class="post-stats"><span><b>16,381</b> 字 · 本文</span><span><b>43</b> 篇 · <b>183,758</b> 字 · 全站</span></p>
 
     </article>
 
