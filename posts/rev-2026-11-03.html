@@ -58,43 +58,43 @@
 <h2 id="s1">DCS</h2>
 <p>在目前主流的iot设备当中，支持整个iot运行的并不是一个程序，而是有多个程序构成的一个完整的文件系统，我们把打包的这个文件系统，称之为固件</p>
 <p>在拿到一个固件之后，我们要做的第一件事情就是解压，固件有非常多的压缩方式，但是我们一般不会深究每一种压缩方式和各自的不同，对我们研究人员来说，只需要知道这是一个固件就可以，因为我们会利用万能的解压工具，binwalk</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1793669949867-71588719-eeed-4434-9a3c-42fad0dfe60b.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1793669949867-71588719-eeed-4434-9a3c-42fad0dfe60b.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../../assets/images/%E4%BA%A7%E4%B8%9A%E7%8F%AD%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0--%E9%80%86%E5%90%91%E4%B8%8E%E4%BA%8C%E8%BF%9B%E5%88%B6--26.11.3/001-a0f8138481.png" title="点击看大图"><img src="../../../assets/images/%E4%BA%A7%E4%B8%9A%E7%8F%AD%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0--%E9%80%86%E5%90%91%E4%B8%8E%E4%BA%8C%E8%BF%9B%E5%88%B6--26.11.3/001-a0f8138481.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>在终端输入</p>
 <pre data-lang="shell"><code> binwalk -e DCS-935L_A1_FW_1.09.02_r3952.bin</code></pre>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1793669949847-a12ea53b-ad34-4d0f-a4d0-d3351a8e968d.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1793669949847-a12ea53b-ad34-4d0f-a4d0-d3351a8e968d.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../../assets/images/%E4%BA%A7%E4%B8%9A%E7%8F%AD%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0--%E9%80%86%E5%90%91%E4%B8%8E%E4%BA%8C%E8%BF%9B%E5%88%B6--26.11.3/002-9bb33802fd.png" title="点击看大图"><img src="../../../assets/images/%E4%BA%A7%E4%B8%9A%E7%8F%AD%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0--%E9%80%86%E5%90%91%E4%B8%8E%E4%BA%8C%E8%BF%9B%E5%88%B6--26.11.3/002-9bb33802fd.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>binwalk会自动帮我们分析固件的情况，并且解压出来</p>
 <p>这里其实扫描出来了两个部分，一个是固件头，lzma格式，第二个部分就是固件的本身，也就是这个文件系统</p>
 <p>进入文件夹，发现解压出来的文件系统和linux操作系统没有区别</p>
 <h3 id="s2">MISP</h3>
 <p>在目前主流的iot设备当中，支持整个iot运行的并不是一个程序，而是有多个程序构成的一个完整的文件系统，我们把打包的这个文件系统，称之为固件</p>
 <p>在拿到一个固件之后，我们要做的第一件事情就是解压，固件有非常多的压缩方式，但是我们一般不会深究每一种压缩方式和各自的不同，对我们研究人员来说，只需要知道这是一个固件就可以，因为我们会利用万能的解压工具，binwalk</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1793669918181-f4a48a18-3fb7-4f01-87da-053838e9a4b2.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1793669918181-f4a48a18-3fb7-4f01-87da-053838e9a4b2.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../../assets/images/%E4%BA%A7%E4%B8%9A%E7%8F%AD%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0--%E9%80%86%E5%90%91%E4%B8%8E%E4%BA%8C%E8%BF%9B%E5%88%B6--26.11.3/003-c7ea8bd077.png" title="点击看大图"><img src="../../../assets/images/%E4%BA%A7%E4%B8%9A%E7%8F%AD%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0--%E9%80%86%E5%90%91%E4%B8%8E%E4%BA%8C%E8%BF%9B%E5%88%B6--26.11.3/003-c7ea8bd077.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>在终端输入</p>
 <pre data-lang="shell"><code> binwalk -e DCS-935L_A1_FW_1.09.02_r3952.bin</code></pre>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1793669918118-91ec22bb-72c1-45a3-91ab-63cb2772fd75.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1793669918118-91ec22bb-72c1-45a3-91ab-63cb2772fd75.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../../assets/images/%E4%BA%A7%E4%B8%9A%E7%8F%AD%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0--%E9%80%86%E5%90%91%E4%B8%8E%E4%BA%8C%E8%BF%9B%E5%88%B6--26.11.3/004-ab2f94b2b7.png" title="点击看大图"><img src="../../../assets/images/%E4%BA%A7%E4%B8%9A%E7%8F%AD%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0--%E9%80%86%E5%90%91%E4%B8%8E%E4%BA%8C%E8%BF%9B%E5%88%B6--26.11.3/004-ab2f94b2b7.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>binwalk会自动帮我们分析固件的情况，并且解压出来</p>
 <p>这里其实扫描出来了两个部分，一个是固件头，lzma格式，第二个部分就是固件的本身，也就是这个文件系统</p>
 <p>进入文件夹，发现解压出来的文件系统和linux操作系统没有区别</p>
 <p>mips架构在程序最开始的是使用sw语句去保存返回地址（也就是ra寄存器）</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/42907020/1793668924809-9282ef9a-b744-4562-8e4e-3aa7fbdd18de.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/42907020/1793668924809-9282ef9a-b744-4562-8e4e-3aa7fbdd18de.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../../assets/images/%E4%BA%A7%E4%B8%9A%E7%8F%AD%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0--%E9%80%86%E5%90%91%E4%B8%8E%E4%BA%8C%E8%BF%9B%E5%88%B6--26.11.3/005-8aacff9da1.png" title="点击看大图"><img src="../../../assets/images/%E4%BA%A7%E4%B8%9A%E7%8F%AD%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0--%E9%80%86%E5%90%91%E4%B8%8E%E4%BA%8C%E8%BF%9B%E5%88%B6--26.11.3/005-8aacff9da1.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>这时候其实是ra通过sw(store word)去保存到栈上</p>
 <p>而在函数结尾的时候，程序会把栈上的返回地址，再加载回ra寄存器</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/42907020/1793668994611-562de081-a328-445b-b1e3-9e01c95346c8.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/42907020/1793668994611-562de081-a328-445b-b1e3-9e01c95346c8.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../../assets/images/%E4%BA%A7%E4%B8%9A%E7%8F%AD%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0--%E9%80%86%E5%90%91%E4%B8%8E%E4%BA%8C%E8%BF%9B%E5%88%B6--26.11.3/006-6daee7f8bd.png" title="点击看大图"><img src="../../../assets/images/%E4%BA%A7%E4%B8%9A%E7%8F%AD%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0--%E9%80%86%E5%90%91%E4%B8%8E%E4%BA%8C%E8%BF%9B%E5%88%B6--26.11.3/006-6daee7f8bd.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>也就是通过lw（load word）去把原本放在栈上的数据保存回ra</p>
 <p>如果我们存在栈溢出，则栈上的数据都会被我们修改掉，这时候加载回ra的数据，就是被我们修改的数据，而程序会根据ra的值来决定我们回到哪个函数，这就起到了劫持程序执行流的过程</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/42907020/1793669188212-435e7322-d9e7-4250-bdea-d9f6e73e5189.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/42907020/1793669188212-435e7322-d9e7-4250-bdea-d9f6e73e5189.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../../assets/images/%E4%BA%A7%E4%B8%9A%E7%8F%AD%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0--%E9%80%86%E5%90%91%E4%B8%8E%E4%BA%8C%E8%BF%9B%E5%88%B6--26.11.3/007-a84d04f03e.png" title="点击看大图"><img src="../../../assets/images/%E4%BA%A7%E4%B8%9A%E7%8F%AD%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0--%E9%80%86%E5%90%91%E4%B8%8E%E4%BA%8C%E8%BF%9B%E5%88%B6--26.11.3/007-a84d04f03e.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>漏洞的位置在76行</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/42907020/1793669239638-0b3f5e2e-a549-4880-9891-58a0d6019744.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/42907020/1793669239638-0b3f5e2e-a549-4880-9891-58a0d6019744.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../../assets/images/%E4%BA%A7%E4%B8%9A%E7%8F%AD%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0--%E9%80%86%E5%90%91%E4%B8%8E%E4%BA%8C%E8%BF%9B%E5%88%B6--26.11.3/008-8c8ae48368.png" title="点击看大图"><img src="../../../assets/images/%E4%BA%A7%E4%B8%9A%E7%8F%AD%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0--%E9%80%86%E5%90%91%E4%B8%8E%E4%BA%8C%E8%BF%9B%E5%88%B6--26.11.3/008-8c8ae48368.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>终端执行</p>
 <pre data-lang="python"><code>export REQUEST_METHOD='POST'</code></pre>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1793669863903-22e63f03-69a2-44e9-b3b8-98a2a1917ff9.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1793669863903-22e63f03-69a2-44e9-b3b8-98a2a1917ff9.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../../assets/images/%E4%BA%A7%E4%B8%9A%E7%8F%AD%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0--%E9%80%86%E5%90%91%E4%B8%8E%E4%BA%8C%E8%BF%9B%E5%88%B6--26.11.3/009-1cf996f854.png" title="点击看大图"><img src="../../../assets/images/%E4%BA%A7%E4%B8%9A%E7%8F%AD%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0--%E9%80%86%E5%90%91%E4%B8%8E%E4%BA%8C%E8%BF%9B%E5%88%B6--26.11.3/009-1cf996f854.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>即对应着</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1793670109313-153bd5b5-ecc8-4565-8d79-ec3c16ddd755.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1793670109313-153bd5b5-ecc8-4565-8d79-ec3c16ddd755.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../../assets/images/%E4%BA%A7%E4%B8%9A%E7%8F%AD%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0--%E9%80%86%E5%90%91%E4%B8%8E%E4%BA%8C%E8%BF%9B%E5%88%B6--26.11.3/010-b1683b00af.png" title="点击看大图"><img src="../../../assets/images/%E4%BA%A7%E4%B8%9A%E7%8F%AD%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0--%E9%80%86%E5%90%91%E4%B8%8E%E4%BA%8C%E8%BF%9B%E5%88%B6--26.11.3/010-b1683b00af.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>（放在一起执行）</p>
 <pre data-lang="python"><code>export REQUEST_METHOD='POST'
 export SOAP_ACTION='1' 
 export CONTENT_LENGTH='1' </code></pre>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1793671210365-3aa439e9-f38e-4b0c-96f9-04bf5a7191e7.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1793671210365-3aa439e9-f38e-4b0c-96f9-04bf5a7191e7.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../../assets/images/%E4%BA%A7%E4%B8%9A%E7%8F%AD%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0--%E9%80%86%E5%90%91%E4%B8%8E%E4%BA%8C%E8%BF%9B%E5%88%B6--26.11.3/011-ce9b01b472.png" title="点击看大图"><img src="../../../assets/images/%E4%BA%A7%E4%B8%9A%E7%8F%AD%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0--%E9%80%86%E5%90%91%E4%B8%8E%E4%BA%8C%E8%BF%9B%E5%88%B6--26.11.3/011-ce9b01b472.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>调试</p>
 <pre data-lang="python"><code>from pwn import *
 
@@ -127,9 +127,9 @@ io.send(XML_BODY)
 io.interactive()
 </code></pre>
 <p>断点位置 402a54</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1793687727331-8b12407d-8630-40f2-ba55-7d852506121b.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1793687727331-8b12407d-8630-40f2-ba55-7d852506121b.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../../assets/images/%E4%BA%A7%E4%B8%9A%E7%8F%AD%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0--%E9%80%86%E5%90%91%E4%B8%8E%E4%BA%8C%E8%BF%9B%E5%88%B6--26.11.3/012-3486ad27a3.png" title="点击看大图"><img src="../../../assets/images/%E4%BA%A7%E4%B8%9A%E7%8F%AD%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0--%E9%80%86%E5%90%91%E4%B8%8E%E4%BA%8C%E8%BF%9B%E5%88%B6--26.11.3/012-3486ad27a3.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>返回地址被更改  </p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1793687753630-df75cbc2-5658-41c3-890d-2800e8f24634.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1793687753630-df75cbc2-5658-41c3-890d-2800e8f24634.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../../assets/images/%E4%BA%A7%E4%B8%9A%E7%8F%AD%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0--%E9%80%86%E5%90%91%E4%B8%8E%E4%BA%8C%E8%BF%9B%E5%88%B6--26.11.3/013-92fac9854b.png" title="点击看大图"><img src="../../../assets/images/%E4%BA%A7%E4%B8%9A%E7%8F%AD%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0--%E9%80%86%E5%90%91%E4%B8%8E%E4%BA%8C%E8%BF%9B%E5%88%B6--26.11.3/013-92fac9854b.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>getshell exp</p>
 <pre data-lang="python"><code>from pwn import *
 

@@ -62,44 +62,44 @@
 <h2 id="s1">WEB</h2>
 <h3 id="s2">[GXYCTF2019]BabySQli</h3>
 <p>打开环境：</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1793113806115-323ef729-81d0-4e74-bf2a-3644fad60c36.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1793113806115-323ef729-81d0-4e74-bf2a-3644fad60c36.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../assets/images/CTF2--26.10.27-web-misc/001-0f0787b711.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.27-web-misc/001-0f0787b711.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>sql注入</p>
 <p>账号：musongli’</p>
 <p>密码：123</p>
 <p>报错：</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1793113806107-0064c2b6-84a4-4a4a-8d9e-0510b4be9007.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1793113806107-0064c2b6-84a4-4a4a-8d9e-0510b4be9007.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../assets/images/CTF2--26.10.27-web-misc/002-057972acec.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.27-web-misc/002-057972acec.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>说明存在注入点</p>
 <p>观察url中没有变换，说明是post请求</p>
 <p>用burp抓包看看</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1793113806425-ac6c9a8b-617b-4ed0-bc7a-9e45a7e460c0.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1793113806425-ac6c9a8b-617b-4ed0-bc7a-9e45a7e460c0.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../assets/images/CTF2--26.10.27-web-misc/003-ae11ea06ac.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.27-web-misc/003-ae11ea06ac.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>发现参数名，name和pw</p>
 <p>可以在这里构造payload</p>
 <p>用union select 测出来字符数是3</p>
 <p>即</p>
 <p>name=2' union select 1,2,3#&amp;pw=1</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1793113806353-50c0a3c0-b9da-48b0-97bc-92c1ea00ae98.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1793113806353-50c0a3c0-b9da-48b0-97bc-92c1ea00ae98.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1793113806379-717129b2-ca01-4a3c-b489-811e12b611eb.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1793113806379-717129b2-ca01-4a3c-b489-811e12b611eb.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../assets/images/CTF2--26.10.27-web-misc/004-bc424c804e.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.27-web-misc/004-bc424c804e.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../assets/images/CTF2--26.10.27-web-misc/005-9c501c0a2c.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.27-web-misc/005-9c501c0a2c.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>题目描述给了源码</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1793113806524-41035164-53a0-4052-8cbd-c6e25717f1fb.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1793113806524-41035164-53a0-4052-8cbd-c6e25717f1fb.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../assets/images/CTF2--26.10.27-web-misc/006-c8a68a6833.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.27-web-misc/006-c8a68a6833.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>可以看看源码分析一下</p>
 <p>这里的判断很简单</p>
 <p>源代码：</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1793113806434-ef0a38f4-0c01-4c3f-9744-e6ce96c6cca6.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1793113806434-ef0a38f4-0c01-4c3f-9744-e6ce96c6cca6.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../assets/images/CTF2--26.10.27-web-misc/007-c84c2f5174.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.27-web-misc/007-c84c2f5174.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>对passwd进行md5，和arr[2]进行比较</p>
 <p>先对输入值进行md5：eccbc87e4b5ce2fe28308fd9f2a7baf3</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1793113806733-230ee9b9-a2e3-4cc5-bfa2-d7e64612c467.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1793113806733-230ee9b9-a2e3-4cc5-bfa2-d7e64612c467.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../assets/images/CTF2--26.10.27-web-misc/008-9a22810adf.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.27-web-misc/008-9a22810adf.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>name=1' union select 1,'admin','eccbc87e4b5ce2fe28308fd9f2a7baf3'#&amp;pw=3</p>
 <p>CTF2{5dd61195-b5ef-469b-b87b-b25701b6fa6f}</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1793113806726-23f233b2-a273-42af-8308-2e9e630a731d.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1793113806726-23f233b2-a273-42af-8308-2e9e630a731d.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../assets/images/CTF2--26.10.27-web-misc/009-f2ccd44922.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.27-web-misc/009-f2ccd44922.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <h2 id="s3">MISC</h2>
 <h3 id="s4">[UTCTF2020]zero</h3>
 <p>给的附件</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1793114526240-f3db9121-d364-44db-9658-ac724611166e.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1793114526240-f3db9121-d364-44db-9658-ac724611166e.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../assets/images/CTF2--26.10.27-web-misc/010-9526098e93.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.27-web-misc/010-9526098e93.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>发现有很多字符在中间把其他字符遮住了</p>
 <p>猜测是零宽字符隐写</p>
 <p>零宽字符隐写是一种利用计算机中<strong>本身不显示</strong>的 Unicode 字符来隐藏信息的技术。</p>
 <p>一把梭了</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1793114526253-37508b5c-0678-49f3-b752-79f8748b9783.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1793114526253-37508b5c-0678-49f3-b752-79f8748b9783.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../assets/images/CTF2--26.10.27-web-misc/011-8cb7c030fd.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.27-web-misc/011-8cb7c030fd.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>flag{whyNOT@sc11_4927aajbqk14}</p>
 <h3 id="s5">[HBNIS2018]低个头</h3>
 <p>真没招了，怎么杂项还有这种题目</p>
@@ -116,14 +116,14 @@
 <p>flag{CTF}</p>
 <h3 id="s6">[GXYCTF2019]SXMgdGhpcyBiYXNlPw==</h3>
 <p>附件：</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1793115572902-1969c983-fc15-4068-9937-683fb82f25cb.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1793115572902-1969c983-fc15-4068-9937-683fb82f25cb.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../assets/images/CTF2--26.10.27-web-misc/012-f0f8dcf28a.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.27-web-misc/012-f0f8dcf28a.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>之前做过类似的</p>
 <p>之前好像是全解出来有一串代码</p>
 <p>但是我用这个解出来结果很奇怪</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1793115572840-87664f0e-bebe-4614-b961-0e89e9d49c52.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1793115572840-87664f0e-bebe-4614-b961-0e89e9d49c52.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../assets/images/CTF2--26.10.27-web-misc/013-6040f448ee.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.27-web-misc/013-6040f448ee.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>内容是法语，但是后面总会有其他内容</p>
 <p>猜测是base64隐写:</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1793115573159-4c947356-d26f-41cd-b807-2df78d1bf950.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1793115573159-4c947356-d26f-41cd-b807-2df78d1bf950.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../assets/images/CTF2--26.10.27-web-misc/014-27f223713d.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.27-web-misc/014-27f223713d.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>flag</p>
 <p>GXY{fazhazhenhaoting}</p>
       </div>

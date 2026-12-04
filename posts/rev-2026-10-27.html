@@ -71,16 +71,16 @@
 #inlcude&lt;stdlib.h&gt;
 #inlcude&lt;windows.h&gt;
 </code></pre>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/42907020/1793001310139-54ee93da-adb8-4c76-adf0-ddea8c9b1f28.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/42907020/1793001310139-54ee93da-adb8-4c76-adf0-ddea8c9b1f28.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../../assets/images/%E4%BA%A7%E4%B8%9A%E7%8F%AD%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0--%E9%80%86%E5%90%91%E4%B8%8E%E4%BA%8C%E8%BF%9B%E5%88%B6--26.10.27/001-dcc098f1f7.png" title="点击看大图"><img src="../../../assets/images/%E4%BA%A7%E4%B8%9A%E7%8F%AD%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0--%E9%80%86%E5%90%91%E4%B8%8E%E4%BA%8C%E8%BF%9B%E5%88%B6--26.10.27/001-dcc098f1f7.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>环境非常稳定，几乎可以在任意的一个环境运行</p>
 <p>动态编译：程序本身，只保留使用到的函数，并且保留的是函数的符号表，而不是函数本身，当动态编译的程序需要运行的时候，程序会依赖外部的环境，我们称之为动态链接库（.dll libc.so.6）</p>
 <p>优势就是程序足够小</p>
 <p>缺点就是对环境依赖比较严重</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/42907020/1793001749695-abf7d8af-1a10-4a03-b8e1-b748f7a4b624.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/42907020/1793001749695-abf7d8af-1a10-4a03-b8e1-b748f7a4b624.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../../assets/images/%E4%BA%A7%E4%B8%9A%E7%8F%AD%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0--%E9%80%86%E5%90%91%E4%B8%8E%E4%BA%8C%E8%BF%9B%E5%88%B6--26.10.27/002-aa90482fb4.png" title="点击看大图"><img src="../../../assets/images/%E4%BA%A7%E4%B8%9A%E7%8F%AD%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0--%E9%80%86%E5%90%91%E4%B8%8E%E4%BA%8C%E8%BF%9B%E5%88%B6--26.10.27/002-aa90482fb4.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>不对程序有任何改变的情况下，程序加载的文件路径是不会变的</p>
 <p>$ cp /lib/i386-linux-gnu/libc.so.6 ./  </p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/42907020/1793060250010-03e720dd-a214-4094-80bd-2b7110291547.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/42907020/1793060250010-03e720dd-a214-4094-80bd-2b7110291547.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/42907020/1793060302378-075df6b4-f376-4779-a8db-2d47d8ecfd99.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/42907020/1793060302378-075df6b4-f376-4779-a8db-2d47d8ecfd99.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../../assets/images/%E4%BA%A7%E4%B8%9A%E7%8F%AD%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0--%E9%80%86%E5%90%91%E4%B8%8E%E4%BA%8C%E8%BF%9B%E5%88%B6--26.10.27/003-4d95a4417e.png" title="点击看大图"><img src="../../../assets/images/%E4%BA%A7%E4%B8%9A%E7%8F%AD%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0--%E9%80%86%E5%90%91%E4%B8%8E%E4%BA%8C%E8%BF%9B%E5%88%B6--26.10.27/003-4d95a4417e.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../../assets/images/%E4%BA%A7%E4%B8%9A%E7%8F%AD%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0--%E9%80%86%E5%90%91%E4%B8%8E%E4%BA%8C%E8%BF%9B%E5%88%B6--26.10.27/004-522426d9ad.png" title="点击看大图"><img src="../../../assets/images/%E4%BA%A7%E4%B8%9A%E7%8F%AD%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0--%E9%80%86%E5%90%91%E4%B8%8E%E4%BA%8C%E8%BF%9B%E5%88%B6--26.10.27/004-522426d9ad.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>libc动态加载</p>
 <p>aslr地址随机化</p>
 <p>linux 页对其 0xf7de0000</p>
@@ -88,13 +88,13 @@
 <p>随机数是加在libc上面的，而不是加在单独的函数上面</p>
 <p>意思是所有的函数加上了一个相同的随机数</p>
 <p>函函数的真实地址=随机数（基地址）+函数在libc里面的偏移量</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/42907020/1793060727346-6e5abae8-1a4f-4c30-9a4e-81aa13e5ea25.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/42907020/1793060727346-6e5abae8-1a4f-4c30-9a4e-81aa13e5ea25.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../../assets/images/%E4%BA%A7%E4%B8%9A%E7%8F%AD%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0--%E9%80%86%E5%90%91%E4%B8%8E%E4%BA%8C%E8%BF%9B%E5%88%B6--26.10.27/005-b44621010d.png" title="点击看大图"><img src="../../../assets/images/%E4%BA%A7%E4%B8%9A%E7%8F%AD%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0--%E9%80%86%E5%90%91%E4%B8%8E%E4%BA%8C%E8%BF%9B%E5%88%B6--26.10.27/005-b44621010d.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>想知道system的真实地址 就必须要知道这个随机数</p>
 <p>随机数在同一次运行当中是不会改变的</p>
 <p>延迟绑定机制</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/42907020/1793061175598-c0c97d3a-613c-41c2-9311-7490bd8bdd91.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/42907020/1793061175598-c0c97d3a-613c-41c2-9311-7490bd8bdd91.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../../assets/images/%E4%BA%A7%E4%B8%9A%E7%8F%AD%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0--%E9%80%86%E5%90%91%E4%B8%8E%E4%BA%8C%E8%BF%9B%E5%88%B6--26.10.27/006-5c8e176016.png" title="点击看大图"><img src="../../../assets/images/%E4%BA%A7%E4%B8%9A%E7%8F%AD%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0--%E9%80%86%E5%90%91%E4%B8%8E%E4%BA%8C%E8%BF%9B%E5%88%B6--26.10.27/006-5c8e176016.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>根据函数的名字，找到函数的真实地址，但是这个行为只发生在我们第一次调用函数的过程中</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/42907020/1793061371003-7b495466-1e5e-4903-a435-074878116310.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/42907020/1793061371003-7b495466-1e5e-4903-a435-074878116310.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../../assets/images/%E4%BA%A7%E4%B8%9A%E7%8F%AD%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0--%E9%80%86%E5%90%91%E4%B8%8E%E4%BA%8C%E8%BF%9B%E5%88%B6--26.10.27/007-843c4ace7b.png" title="点击看大图"><img src="../../../assets/images/%E4%BA%A7%E4%B8%9A%E7%8F%AD%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0--%E9%80%86%E5%90%91%E4%B8%8E%E4%BA%8C%E8%BF%9B%E5%88%B6--26.10.27/007-843c4ace7b.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>当我们第二次调用函数的时候，程序直接跳转到了函数的真实地址，这个真实地址是从哪里来的呢</p>
 <p>函数的真实地址会被存放在got表里面</p>
 <p>调用system</p>
@@ -265,7 +265,7 @@ setvbuf_addr = u64(io.recv(6).ljust(8, b"\x00"))
 log.success("setvbuf addr = " + hex(setvbuf_addr))
 io.interactive()
 </code></pre>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1793080896092-7cb1d414-0a2f-442b-aacb-de0d1463f9ef.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1793080896092-7cb1d414-0a2f-442b-aacb-de0d1463f9ef.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../../assets/images/%E4%BA%A7%E4%B8%9A%E7%8F%AD%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0--%E9%80%86%E5%90%91%E4%B8%8E%E4%BA%8C%E8%BF%9B%E5%88%B6--26.10.27/008-70f741b109.png" title="点击看大图"><img src="../../../assets/images/%E4%BA%A7%E4%B8%9A%E7%8F%AD%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0--%E9%80%86%E5%90%91%E4%B8%8E%E4%BA%8C%E8%BF%9B%E5%88%B6--26.10.27/008-70f741b109.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>进一步泄露</p>
 <pre data-lang="python"><code>from pwn import *
 
@@ -294,7 +294,7 @@ log.success("libc base = " + hex(libc_base))
 log.success("system addr = " + hex(system))
 log.success("binsh addr = " + hex(binsh))
 io.interactive()</code></pre>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1793080880019-c6833a98-7172-484c-91b3-9f6489b030bb.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1793080880019-c6833a98-7172-484c-91b3-9f6489b030bb.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../../assets/images/%E4%BA%A7%E4%B8%9A%E7%8F%AD%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0--%E9%80%86%E5%90%91%E4%B8%8E%E4%BA%8C%E8%BF%9B%E5%88%B6--26.10.27/009-3384dc3c4d.png" title="点击看大图"><img src="../../../assets/images/%E4%BA%A7%E4%B8%9A%E7%8F%AD%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0--%E9%80%86%E5%90%91%E4%B8%8E%E4%BA%8C%E8%BF%9B%E5%88%B6--26.10.27/009-3384dc3c4d.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <h3 id="s12">练习2payload</h3>
 <pre data-lang="python"><code>from pwn import *
 

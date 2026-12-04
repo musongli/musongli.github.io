@@ -67,43 +67,43 @@
 <p>解了两层base64但是没用</p>
 <p>看wp才知道这是base64隐写</p>
 <p><strong>Base64 </strong><strong>隐写</strong>是指：利用 Base64 编码中<strong>填充位（</strong><strong>padding</strong><strong>）对应的</strong><strong>“</strong><strong>无效比特</strong><strong>”</strong>来藏数据。改了这些比特，Base64 字符串变了，但解码出来的原始内容<strong>完全不变</strong>，所以肉眼和普通解码工具都发现不了。</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792808705499-7474746c-5fc9-49f2-8896-37822aa6ee6b.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792808705499-7474746c-5fc9-49f2-8896-37822aa6ee6b.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../assets/images/CTF2--26.10.24-misc-web/001-2a3a49089e.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.24-misc-web/001-2a3a49089e.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>随波逐流一把梭</p>
 <p>flag{6aseb4_f33!}</p>
 <h3 id="s3">USB</h3>
 <p>附件：</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792811025079-f42abce9-ec3d-4b05-bab1-1fcd9b859ec8.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792811025079-f42abce9-ec3d-4b05-bab1-1fcd9b859ec8.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../assets/images/CTF2--26.10.24-misc-web/002-a380969e03.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.24-misc-web/002-a380969e03.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>先看rar</p>
 <p>Rar块修复</p>
 <p>用winrar打开会报错</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792811025075-b7cfa82a-a2b4-413d-b028-643a2c2e8783.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792811025075-b7cfa82a-a2b4-413d-b028-643a2c2e8783.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../assets/images/CTF2--26.10.24-misc-web/003-47d8e00331.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.24-misc-web/003-47d8e00331.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>文件头损坏233.png，但是里面只有一个flag.txt</p>
 <p>用工具修复一下rar</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792811025245-420bba38-4910-4b1e-92a4-38b6e0956beb.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792811025245-420bba38-4910-4b1e-92a4-38b6e0956beb.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../assets/images/CTF2--26.10.24-misc-web/004-58544738ef.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.24-misc-web/004-58544738ef.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>修复后发现一张 图片</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792811025109-61333cd7-2754-42ed-ab11-900db4b04222.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792811025109-61333cd7-2754-42ed-ab11-900db4b04222.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../assets/images/CTF2--26.10.24-misc-web/005-6d0a2ed22a.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.24-misc-web/005-6d0a2ed22a.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>Stegsolve打开发现蓝色通道0存在一张二维码</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792811025194-f538a365-37d8-4cc3-84e4-014a18c6a945.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792811025194-f538a365-37d8-4cc3-84e4-014a18c6a945.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../assets/images/CTF2--26.10.24-misc-web/006-114a15aaa1.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.24-misc-web/006-114a15aaa1.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>内容是</p>
 <p>ci{v3erf_0tygidv2_fc0}</p>
 <p>再看看ftm文件</p>
 <p>用foremost分离出两个zip</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792811025497-bfcfea8d-8e9b-4a2c-b0af-dc75b1b466ec.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792811025497-bfcfea8d-8e9b-4a2c-b0af-dc75b1b466ec.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../assets/images/CTF2--26.10.24-misc-web/007-f02a37552b.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.24-misc-web/007-f02a37552b.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>用这个项目</p>
 <p>Zip文件里是抓包文件</p>
 <p>并且全是usb流量</p>
 <p><a href="https://github.com/WangYihang/UsbKeyboardDataHacker/blob/main/UsbKeyboardDataHacker.py#L9" target="_blank" rel="noopener">UsbKeyboardDataHacker/UsbKeyboardDataHacker.py at main · WangYihang/UsbKeyboardDataHacker</a></p>
 <p>从USB键盘的流量抓包文件（pcap）里恢复出用户按下的按键信息</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792811025457-2117e3df-74a1-4fa1-8a20-ea6271cd70e0.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792811025457-2117e3df-74a1-4fa1-8a20-ea6271cd70e0.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../assets/images/CTF2--26.10.24-misc-web/008-24b6f3694f.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.24-misc-web/008-24b6f3694f.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>解出密钥是xinan</p>
 <p>维吉尼亚解密</p>
 <p>对刚解出来的</p>
 <p>ci{v3erf_0tygidv2_fc0}</p>
 <p>进行解密</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792811025441-5f9422eb-628b-41f1-a1bc-f23050b3548a.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792811025441-5f9422eb-628b-41f1-a1bc-f23050b3548a.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../assets/images/CTF2--26.10.24-misc-web/009-5c344f9a2d.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.24-misc-web/009-5c344f9a2d.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>再进行栏杆密码解密</p>
 <p>随波逐流栏杆密码</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792811025494-8545177e-77be-4983-961f-5cd79322f091.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792811025494-8545177e-77be-4983-961f-5cd79322f091.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../assets/images/CTF2--26.10.24-misc-web/010-d4e65d83a6.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.24-misc-web/010-d4e65d83a6.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>flag{vig3ne2e_is_c00l}</p>
 <h2 id="s4">WEB</h2>
 <h3 id="s5">[网鼎杯 2020 青龙组]AreUSerialz</h3>
@@ -193,10 +193,10 @@ if(isset($_GET{'str'})) {
 Bad Hacker!</code></pre>
 <p>这题其实是比较常规的反序列化</p>
 <p>先看请求类型</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792836358467-d7f75f92-8f46-419a-b30e-8062b25715f3.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792836358467-d7f75f92-8f46-419a-b30e-8062b25715f3.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../assets/images/CTF2--26.10.24-misc-web/011-41f5f8aef0.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.24-misc-web/011-41f5f8aef0.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>这里是get请求，参数是str</p>
 <p>然后也能看到反序列化入口</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792836358369-e38cac37-4164-4b06-8ad4-bcd2d47e90d6.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792836358369-e38cac37-4164-4b06-8ad4-bcd2d47e90d6.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../assets/images/CTF2--26.10.24-misc-web/012-8933914daf.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.24-misc-web/012-8933914daf.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>这题类只有一个，可以提前构造好：</p>
 <p>O:11:”FileHandler”:3:{   }</p>
 <p>然后看函数</p>
@@ -206,63 +206,63 @@ Bad Hacker!</code></pre>
 <p><strong>__destruct() </strong><strong>是一个魔术方法，它在对象生命周期结束时被调用。这个方法不需要显式调用，而是在对象不再被引用或者脚本执行结束时自动触发。</strong></p>
 <p>反序列化时不会调用 __construct，但脚本结束、对象销毁时会调用 __destruct</p>
 <p>因此入口在<strong>__destruct()</strong>，观察<strong>__destruct()</strong>所在函数</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792836358574-0e23f0da-fd11-4108-9983-ff14b0c2efff.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792836358574-0e23f0da-fd11-4108-9983-ff14b0c2efff.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../assets/images/CTF2--26.10.24-misc-web/013-c4c99f5457.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.24-misc-web/013-c4c99f5457.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>这里传输op的值为字符串的2会让op等于字符串1</p>
 <p>如果不是，会执行下面的两条</p>
 <p>$this-&gt;process();</p>
 <p>让当前对象调用方法process();</p>
 <p>看方法process</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792836358734-432e98f6-e5d8-4dbf-999b-f9dcb4cdcae5.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792836358734-432e98f6-e5d8-4dbf-999b-f9dcb4cdcae5.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a>这里要让op==“2”才能执行read和output</p>
+<p><a class="fig" href="../../assets/images/CTF2--26.10.24-misc-web/014-84a9ac765c.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.24-misc-web/014-84a9ac765c.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a>这里要让op==“2”才能执行read和output</p>
 <p>所以最开始应该让op等于整型的2</p>
 <p>继续看read和output方法</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792836358603-a096b648-7f05-4e26-bb4b-5651e8ff457b.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792836358603-a096b648-7f05-4e26-bb4b-5651e8ff457b.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../assets/images/CTF2--26.10.24-misc-web/015-eb58592d5f.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.24-misc-web/015-eb58592d5f.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>读取filename所指定的的文件并返回里面的内容</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792836358694-a856e737-8437-4aa7-ae78-5743941a9055.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792836358694-a856e737-8437-4aa7-ae78-5743941a9055.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../assets/images/CTF2--26.10.24-misc-web/016-cc31a136d2.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.24-misc-web/016-cc31a136d2.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>返回$s的内容</p>
 <p>看看对象的类型</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792836358768-5691f044-3672-4fae-affd-154400a24185.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792836358768-5691f044-3672-4fae-affd-154400a24185.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../assets/images/CTF2--26.10.24-misc-web/017-7716db92ed.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.24-misc-web/017-7716db92ed.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>所以可以先简单构造</p>
 <p>O:11:"FileHandler":2:{s:5:"\0<em>\0op";i:2;S:11:"\00</em>\00filename";s:8:"flag.php";}</p>
 <p>返回</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792836358855-04b6225d-266d-424f-95a3-e9fe3043ddad.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792836358855-04b6225d-266d-424f-95a3-e9fe3043ddad.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../assets/images/CTF2--26.10.24-misc-web/018-c9b1d58c27.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.24-misc-web/018-c9b1d58c27.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>这里要注意</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792836358863-f25438ae-946b-40a7-9b6f-465fb94863e9.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792836358863-f25438ae-946b-40a7-9b6f-465fb94863e9.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../assets/images/CTF2--26.10.24-misc-web/019-92517ecc6a.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.24-misc-web/019-92517ecc6a.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>这个函数</p>
 <p>意思是ascii码要落到这个范围里面，但是/0的ascii码是0，不在这个范围，所以被拦截了</p>
 <p>但是用16进制/00可以绕过</p>
 <p>\xx 是<strong>两位十六进制</strong>，00 表示 0x00。  <br>写 \0 不完整，PHP 不知道这是转义还是普通字符，容易解析错。</p>
 <p>O:11:"FileHandler":2:{S:5:"\00<em>\00op";i:2;S:11:"\00</em>\00filename";s:8:"flag.php";}</p>
 <p>看源码得到</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792836358946-29a85596-2698-4d2e-b757-c3a04b30d62d.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792836358946-29a85596-2698-4d2e-b757-c3a04b30d62d.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../assets/images/CTF2--26.10.24-misc-web/020-019d3751f8.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.24-misc-web/020-019d3751f8.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p><strong>CTF2{6958fcec-e854-49ab-8ad4-3411e2e232e6}</strong></p>
 <h3 id="s6">[MRCTF2020]你传你🐎呢</h3>
 <p>直接上传木马</p>
 <p>被拦截</p>
 <p>修改connect-type</p>
 <p>也被拦截</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792841008921-49aa1435-0b38-4df4-a102-a976a238337e.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792841008921-49aa1435-0b38-4df4-a102-a976a238337e.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../assets/images/CTF2--26.10.24-misc-web/021-21e7f5021a.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.24-misc-web/021-21e7f5021a.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>上传什么内容也没的php，被拦截</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792841027978-1bcd4fc5-a9a8-4b74-b10f-49f3015ec9e8.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792841027978-1bcd4fc5-a9a8-4b74-b10f-49f3015ec9e8.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../assets/images/CTF2--26.10.24-misc-web/022-abeef6ba2a.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.24-misc-web/022-abeef6ba2a.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>但是上传修改后缀后的木马上传成功</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792841009139-8dd2b8e0-3d1a-4c9f-afe0-dc819059c0e3.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792841009139-8dd2b8e0-3d1a-4c9f-afe0-dc819059c0e3.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../assets/images/CTF2--26.10.24-misc-web/023-4d2fdec8fd.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.24-misc-web/023-4d2fdec8fd.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>猜测前端有黑名单</p>
 <p>上传.htaccess依旧拦截</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792841009030-87004189-6e73-4662-9755-338110b365f3.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792841009030-87004189-6e73-4662-9755-338110b365f3.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../assets/images/CTF2--26.10.24-misc-web/024-ade7d228af.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.24-misc-web/024-ade7d228af.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>修改content-type依旧拦截</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792841009032-6e2346e9-d8cc-4dd9-a1e5-565d0ecd0dfc.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792841009032-6e2346e9-d8cc-4dd9-a1e5-565d0ecd0dfc.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../assets/images/CTF2--26.10.24-misc-web/025-f45b1de205.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.24-misc-web/025-f45b1de205.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>上传.htaccess.jpg</p>
 <p>然后抓包删掉后缀</p>
 <p>成功上传</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792841009170-b2d2c094-4ce7-4d62-8bef-6c66dc19b475.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792841009170-b2d2c094-4ce7-4d62-8bef-6c66dc19b475.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../assets/images/CTF2--26.10.24-misc-web/026-5835c89638.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.24-misc-web/026-5835c89638.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>上传pass.jpg</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792841009311-6b92fb23-cc0c-4f70-92c9-a44f51996959.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792841009311-6b92fb23-cc0c-4f70-92c9-a44f51996959.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../assets/images/CTF2--26.10.24-misc-web/027-024179f92b.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.24-misc-web/027-024179f92b.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>路径：</p>
 <p>upload/49ee59543149a02427c0a7d78a0909e8/pass.jpg</p>
 <p>（这题不同浏览器上传的路径会不一样，.htaccess需要文件在同一个目录）</p>
 <p>蚁剑连接</p>
 <p><a href="http://376736d7c17cd57738b20e6a.http-ctf2.dasctf.com/upload/49ee59543149a02427c0a7d78a0909e8/pass.jpg" target="_blank" rel="noopener">http://376736d7c17cd57738b20e6a.http-ctf2.dasctf.com/upload/49ee59543149a02427c0a7d78a0909e8/pass.jpg</a></p>
 <p>pass</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792841009284-ca6e7686-4e32-4e09-8a7c-803bf307cd58.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792841009284-ca6e7686-4e32-4e09-8a7c-803bf307cd58.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../assets/images/CTF2--26.10.24-misc-web/028-37b45a8745.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.24-misc-web/028-37b45a8745.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>CTF2{7b5ea8eb-2bb3-4d1a-b4c0-676145700d89}</p>
 <h3 id="s7">WriteShell</h3>
 <p>打开环境</p>
@@ -282,13 +282,13 @@ var_dump($shell_name);
 ?&gt;
 string(36) "7f2554b72e03ec156e02e83943f6ccf0.php"</code></pre>
 <p>审阅代码，从get注入点开始</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792848975629-1dae5cc5-2b07-458f-81db-9a7040300716.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792848975629-1dae5cc5-2b07-458f-81db-9a7040300716.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../assets/images/CTF2--26.10.24-misc-web/029-f334a56c0f.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.24-misc-web/029-f334a56c0f.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>这里是创建一个数组，里面有一个键值对，键是hacker，值是我们传入的cmd的值</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792848975616-2f507c0c-5ba2-4f84-b051-de93d09da3b3.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792848975616-2f507c0c-5ba2-4f84-b051-de93d09da3b3.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../assets/images/CTF2--26.10.24-misc-web/030-335e413367.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.24-misc-web/030-335e413367.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>这是一个拼接的作用</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792848975736-a5208cb1-cedf-4f69-a577-dd8453d08da8.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792848975736-a5208cb1-cedf-4f69-a577-dd8453d08da8.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../assets/images/CTF2--26.10.24-misc-web/031-db669e3150.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.24-misc-web/031-db669e3150.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>把数组res又拆成key和value</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792848975844-be3183b3-9665-49ec-8e54-1bc4ed1671e3.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792848975844-be3183b3-9665-49ec-8e54-1bc4ed1671e3.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../assets/images/CTF2--26.10.24-misc-web/032-a212a3b420.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.24-misc-web/032-a212a3b420.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>$code .= 是 PHP 的<strong>字符串追加赋值</strong>运算符。</p>
 <p>即code最后等于</p>
 <p> ‘ $value ‘ , ];</p>
@@ -296,7 +296,7 @@ string(36) "7f2554b72e03ec156e02e83943f6ccf0.php"</code></pre>
 <p>'传的cmd值',];</p>
 <p>看到拼接逻辑，我们可以利用这个拼接的方法来写其他东西</p>
 <p>再看后面的代码</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792848975783-b6faaca2-c11c-4f6c-8d83-4ef4dc2afdc0.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792848975783-b6faaca2-c11c-4f6c-8d83-4ef4dc2afdc0.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../assets/images/CTF2--26.10.24-misc-web/033-01a7caead5.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.24-misc-web/033-01a7caead5.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>这里是写文件的操作</p>
 <p>$shell_name = md5(uniqid()).".php";</p>
 <p>这是生成一个随机文件名</p>
@@ -311,18 +311,18 @@ string(36) "7f2554b72e03ec156e02e83943f6ccf0.php"</code></pre>
 <p>var_dump($shell_name);</p>
 <p>在页面上打印出刚刚生成的文件名。</p>
 <p>即</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792848975936-ad3237eb-8625-4f44-9406-63fceca876d2.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792848975936-ad3237eb-8625-4f44-9406-63fceca876d2.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../assets/images/CTF2--26.10.24-misc-web/034-6c5cebe5f1.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.24-misc-web/034-6c5cebe5f1.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>通过拼接方法构造一个木马</p>
 <p>',eval($_POST[pass]),'</p>
 <p>要注意让两边的引号闭合</p>
 <p>成功后蚁剑连接，根目录就是flag</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792848976063-db2323fe-0506-4eb7-8e76-2791f715c5ab.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792848976063-db2323fe-0506-4eb7-8e76-2791f715c5ab.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../assets/images/CTF2--26.10.24-misc-web/035-038d916fd3.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.24-misc-web/035-038d916fd3.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>CTF2{a63a0906-2430-41d7-9118-cc1287c2b983}</p>
 <p>另注：</p>
 <p>（蚁剑利用的密码要eval的，因为蚁剑的实现过程其实是利用的php函数调用）</p>
 <p><strong>eval</strong>接收<strong> PHP </strong>代码，<strong>system</strong>接收<strong> shell</strong>命令</p>
 <h3 id="s8">babypython[国赛总决赛复现]</h3>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792851626061-aeca81f1-d5f7-43c5-b6d4-99974c8c17ff.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792851626061-aeca81f1-d5f7-43c5-b6d4-99974c8c17ff.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../assets/images/CTF2--26.10.24-misc-web/036-1fba41f3c6.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.24-misc-web/036-1fba41f3c6.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>要求只上传zip文件</p>
 <p>这题有两种解法</p>
 <p>非预期解很简单</p>
@@ -339,20 +339,20 @@ string(36) "7f2554b72e03ec156e02e83943f6ccf0.php"</code></pre>
 <p>environ —— 这个进程 "出生时拿到的环境变量清单"</p>
 <p>environ 记录进程启动那一刻继承到的全部环境变量（一组 名字=值 的配置，比如 PATH、语言、以及部署 时塞进去的密钥 /flag）。</p>
 <p>之后就能看到flag了</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792851626181-2cedc661-cd21-4fa0-81ee-09840514fd3d.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792851626181-2cedc661-cd21-4fa0-81ee-09840514fd3d.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../assets/images/CTF2--26.10.24-misc-web/037-60f02c9e8d.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.24-misc-web/037-60f02c9e8d.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>FLAG=CTF2{6d26a7d1-b428-44aa-8f6b-9b518f288a18}</p>
 <p>照例来说有第二种解法的，但是没找到wp</p>
 <p>Ai给我写的也是用第一种方法搞到手的源码才写出来的</p>
 <h3 id="s9">[VNCTF2022公开赛]GameV4.0</h3>
 <p>小游戏</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792852706482-59e52c2e-de81-438e-acd3-0efcb9d4c768.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792852706482-59e52c2e-de81-438e-acd3-0efcb9d4c768.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../assets/images/CTF2--26.10.24-misc-web/038-097bc56273.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.24-misc-web/038-097bc56273.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>查看源码</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792852706577-c068de7c-464d-495a-8619-91cd42a99990.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792852706577-c068de7c-464d-495a-8619-91cd42a99990.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../assets/images/CTF2--26.10.24-misc-web/039-5cb20a4334.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.24-misc-web/039-5cb20a4334.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>看data.js</p>
 <p>在末尾有base64</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792852706633-1f005280-e9b4-4d14-8baf-a422245d8e2b.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792852706633-1f005280-e9b4-4d14-8baf-a422245d8e2b.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../assets/images/CTF2--26.10.24-misc-web/040-7ab111d0ce.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.24-misc-web/040-7ab111d0ce.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>解码得到</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792852706709-9a794c5a-6e4b-45e3-a6ea-68fc32939699.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792852706709-9a794c5a-6e4b-45e3-a6ea-68fc32939699.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../assets/images/CTF2--26.10.24-misc-web/041-44da8eed15.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.24-misc-web/041-44da8eed15.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>VNCTF%7BWelcome_to_VNCTF2022%7D</p>
 <p>即</p>
 <p>VNCTF{Welcome_to_VNCTF2022}</p>

@@ -61,60 +61,60 @@
 <h2 id="s1">黑客帝国</h2>
 <p>Jack很喜欢看黑客帝国电影，一天他正在上网时突然发现屏幕不受控制，出现了很多数据再滚屏，结束后留下了一份神秘的数据文件，难道这是另一个世界给Jack留下的信息？聪明的你能帮Jack破解这份数据的意义吗？ 注意：得到的 flag 请包上 flag{} 提交</p>
 <p>打开压缩包发现是</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792165361864-46d2509c-2238-40d6-98be-2e2a347aa565.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792165361864-46d2509c-2238-40d6-98be-2e2a347aa565.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../assets/images/CTF2--26.10.16-misc/001-1b210a2db4.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.16-misc/001-1b210a2db4.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>可能是16进制字节流</p>
 <p>用自己的工具识别出的rar</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792165361892-291b501e-c993-4451-b136-32b470948226.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792165361892-291b501e-c993-4451-b136-32b470948226.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../assets/images/CTF2--26.10.16-misc/002-4782f19017.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.16-misc/002-4782f19017.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>下载rar</p>
 <p>要密码，爆破出来四位数字</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792165362048-a594cfd2-e665-4396-a1ba-d2ac818db1ce.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792165362048-a594cfd2-e665-4396-a1ba-d2ac818db1ce.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../assets/images/CTF2--26.10.16-misc/003-2eeadd03a6.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.16-misc/003-2eeadd03a6.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>3690</p>
-<p>解压出来图片<br><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792165361836-9ed3940f-9e25-4940-b14b-3157c424947a.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792165361836-9ed3940f-9e25-4940-b14b-3157c424947a.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p>解压出来图片<br><a class="fig" href="../../assets/images/CTF2--26.10.16-misc/004-3fe5384f49.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.16-misc/004-3fe5384f49.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>但是打不开</p>
 <p>用工具看到是jpg格式的文件尾</p>
 <p>用工具修改文件头得到：</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792165362196-4eeea9dc-ac6b-464b-aeb5-1069ba02bb92.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792165362196-4eeea9dc-ac6b-464b-aeb5-1069ba02bb92.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../assets/images/CTF2--26.10.16-misc/005-b03d256eb4.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.16-misc/005-b03d256eb4.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>flag{57cd4cfd4e07505b98048ca106132125}</p>
 <h2 id="s2">webshell后门</h2>
 <p>朋友的网站被黑客上传了webshell后门，他把网站打包备份了，你能帮忙找到黑客的webshell在哪吗？(Webshell中的密码(md5)即为答案)。 注意：得到的 flag 请包上 flag{} 提交</p>
 <p>解压的时候被火绒拦了</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792165377089-355c4b21-d62a-491c-a30a-5779c999d0c0.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792165377089-355c4b21-d62a-491c-a30a-5779c999d0c0.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../assets/images/CTF2--26.10.16-misc/006-93e669e217.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.16-misc/006-93e669e217.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>看到路径</p>
 <p>关掉火绒重新解压</p>
 <p>找到文件</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792165377121-d865ffae-0ac0-4f58-9321-2d87b361f466.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792165377121-d865ffae-0ac0-4f58-9321-2d87b361f466.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../assets/images/CTF2--26.10.16-misc/007-4947ff0f8f.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.16-misc/007-4947ff0f8f.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>flag{ba8e6c6f35a53933b871480bb9a9545c}</p>
 <h2 id="s3">[BJDCTF2020]认真你就输了</h2>
 <p>得到的 flag 请包上 flag{} 提交。来源：<a href="https://ctf2.dasctf.com/external-link?url=https%3A%2F%2Fgithub.com%2FBjdsecCA%2FBJDCTF2020" target="_blank" rel="noopener">https://github.com/BjdsecCA/BJDCTF2020</a></p>
 <p>附件xls，但是识别出来是zip</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792166083194-6a2c14dd-ded6-49cc-b7f6-38fb564a780f.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792166083194-6a2c14dd-ded6-49cc-b7f6-38fb564a780f.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../assets/images/CTF2--26.10.16-misc/008-4f04dfdc63.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.16-misc/008-4f04dfdc63.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>修改文件头报存</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792166083117-182f521c-6286-4b9c-9343-f171ab0a1694.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792166083117-182f521c-6286-4b9c-9343-f171ab0a1694.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../assets/images/CTF2--26.10.16-misc/009-005c1a150d.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.16-misc/009-005c1a150d.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>内容是这些</p>
 <p>搜索框直接找flag</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792166083224-afc58382-e190-40e0-b748-26dea34d419d.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792166083224-afc58382-e190-40e0-b748-26dea34d419d.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../assets/images/CTF2--26.10.16-misc/010-eba90f5291.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.16-misc/010-eba90f5291.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>flag{M9eVfi2Pcs#}</p>
 <h2 id="s4">谁赢了比赛？</h2>
 <p>小光非常喜欢下围棋。一天，他找到了一张棋谱，但是看不出到底是谁赢了。你能帮他看看到底是谁赢了么？ 注意：得到的 flag 请包上 flag{} 提交</p>
 <p>记忆犹新</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792166952218-2ef23c69-98e7-41b1-b8bc-52ec56bb70be.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792166952218-2ef23c69-98e7-41b1-b8bc-52ec56bb70be.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../assets/images/CTF2--26.10.16-misc/011-c0dda63b4b.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.16-misc/011-c0dda63b4b.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>识别出rar文件</p>
 <p>打开gif提示要密码</p>
 <p>数字爆破：</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792166952218-1072ef9c-d12c-4257-8e68-ddcccdb1bac4.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792166952218-1072ef9c-d12c-4257-8e68-ddcccdb1bac4.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../assets/images/CTF2--26.10.16-misc/012-140fe5a9bd.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.16-misc/012-140fe5a9bd.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>1020</p>
 <p>用stegsolve逐帧看</p>
 <p>在第310帧的时候，发现</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792166952267-a05f5d70-d6b0-4200-a505-84df65db2be3.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792166952267-a05f5d70-d6b0-4200-a505-84df65db2be3.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../assets/images/CTF2--26.10.16-misc/013-d59dfb6950.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.16-misc/013-d59dfb6950.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>下载这一帧的图片</p>
 <p>观察通道发现二维码</p>
 <p>flag{shanxiajingwu_won_the_game}</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792166952355-1f68670a-7dfd-43d9-bfee-be6a03af1262.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792166952355-1f68670a-7dfd-43d9-bfee-be6a03af1262.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../assets/images/CTF2--26.10.16-misc/014-8e6bc4435b.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.16-misc/014-8e6bc4435b.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <h2 id="s5">很好的色彩呃？</h2>
 <p>这题太扯了</p>
 <p>每一列颜色都不一样</p>
 <p>用工具提取颜色代码</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792167917510-cff209a6-ea5c-48c2-98a5-bab94e96283f.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792167917510-cff209a6-ea5c-48c2-98a5-bab94e96283f.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../assets/images/CTF2--26.10.16-misc/015-9a012639ee.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.16-misc/015-9a012639ee.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>得到这些</p>
 <p>#8B8B61, #8B8B70, #8B8B6A, #8B8B65, #8B8B73</p>
 <p>取后面的两位数字</p>

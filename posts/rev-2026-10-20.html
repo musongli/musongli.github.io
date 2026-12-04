@@ -58,11 +58,11 @@
       <div class="prose">
 <p>tab：流程图和伪代码之间切换</p>
 <p>空格：流程图和ida-view之间切换</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792479626334-e414d57a-01b8-44a5-b504-b1966732619f.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792479626334-e414d57a-01b8-44a5-b504-b1966732619f.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../../assets/images/%E4%BA%A7%E4%B8%9A%E7%8F%AD%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0--%E9%80%86%E5%90%91%E4%B8%8E%E4%BA%8C%E8%BF%9B%E5%88%B6--26.10.20/001-eb0c27244f.png" title="点击看大图"><img src="../../../assets/images/%E4%BA%A7%E4%B8%9A%E7%8F%AD%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0--%E9%80%86%E5%90%91%E4%B8%8E%E4%BA%8C%E8%BF%9B%E5%88%B6--26.10.20/001-eb0c27244f.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>判断栈溢出（rsp是64位的意思）</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792477551761-4c65a4e9-9aaf-467d-a6b7-27e2be2e837b.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792477551761-4c65a4e9-9aaf-467d-a6b7-27e2be2e837b.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../../assets/images/%E4%BA%A7%E4%B8%9A%E7%8F%AD%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0--%E9%80%86%E5%90%91%E4%B8%8E%E4%BA%8C%E8%BF%9B%E5%88%B6--26.10.20/002-c3fc878843.png" title="点击看大图"><img src="../../../assets/images/%E4%BA%A7%E4%B8%9A%E7%8F%AD%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0--%E9%80%86%E5%90%91%E4%B8%8E%E4%BA%8C%E8%BF%9B%E5%88%B6--26.10.20/002-c3fc878843.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>读入位置大于距离</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792477592434-6bcdd067-41bd-4661-b52b-fc1b73e00ec6.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792477592434-6bcdd067-41bd-4661-b52b-fc1b73e00ec6.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../../assets/images/%E4%BA%A7%E4%B8%9A%E7%8F%AD%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0--%E9%80%86%E5%90%91%E4%B8%8E%E4%BA%8C%E8%BF%9B%E5%88%B6--26.10.20/003-8ba52028ed.png" title="点击看大图"><img src="../../../assets/images/%E4%BA%A7%E4%B8%9A%E7%8F%AD%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0--%E9%80%86%E5%90%91%E4%B8%8E%E4%BA%8C%E8%BF%9B%E5%88%B6--26.10.20/003-8ba52028ed.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>x32栈溢出</p>
 <pre data-lang="python"><code>from pwn import *
 
@@ -94,33 +94,33 @@ io.send(payload)
 io.interactive()
 </code></pre>
 <p>ret在ida里随便找一个retn</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792478984901-f0212475-5235-4f9a-97e9-783e2c017dee.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792478984901-f0212475-5235-4f9a-97e9-783e2c017dee.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../../assets/images/%E4%BA%A7%E4%B8%9A%E7%8F%AD%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0--%E9%80%86%E5%90%91%E4%B8%8E%E4%BA%8C%E8%BF%9B%E5%88%B6--26.10.20/004-d982c0c1c4.png" title="点击看大图"><img src="../../../assets/images/%E4%BA%A7%E4%B8%9A%E7%8F%AD%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0--%E9%80%86%E5%90%91%E4%B8%8E%E4%BA%8C%E8%BF%9B%E5%88%B6--26.10.20/004-d982c0c1c4.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>我这里选了0x400772</p>
 <p>运行了就能rce</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792479100591-e1c2d627-420e-4766-bff9-ecbb7f341f83.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792479100591-e1c2d627-420e-4766-bff9-ecbb7f341f83.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a>.</p>
+<p><a class="fig" href="../../../assets/images/%E4%BA%A7%E4%B8%9A%E7%8F%AD%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0--%E9%80%86%E5%90%91%E4%B8%8E%E4%BA%8C%E8%BF%9B%E5%88%B6--26.10.20/005-e28d272956.png" title="点击看大图"><img src="../../../assets/images/%E4%BA%A7%E4%B8%9A%E7%8F%AD%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0--%E9%80%86%E5%90%91%E4%B8%8E%E4%BA%8C%E8%BF%9B%E5%88%B6--26.10.20/005-e28d272956.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a>.</p>
 <h2 id="s1">pwn3</h2>
 <p>定位到main函数</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792480489032-0d306854-605c-485d-ae1d-c9618ce145bd.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792480489032-0d306854-605c-485d-ae1d-c9618ce145bd.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../../assets/images/%E4%BA%A7%E4%B8%9A%E7%8F%AD%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0--%E9%80%86%E5%90%91%E4%B8%8E%E4%BA%8C%E8%BF%9B%E5%88%B6--26.10.20/006-d0c2204912.png" title="点击看大图"><img src="../../../assets/images/%E4%BA%A7%E4%B8%9A%E7%8F%AD%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0--%E9%80%86%E5%90%91%E4%B8%8E%E4%BA%8C%E8%BF%9B%E5%88%B6--26.10.20/006-d0c2204912.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>发现栈溢出（rbp看出是x64位的）</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792480504378-602d47a0-598d-4601-9116-b2fcff7d58e2.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792480504378-602d47a0-598d-4601-9116-b2fcff7d58e2.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../../assets/images/%E4%BA%A7%E4%B8%9A%E7%8F%AD%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0--%E9%80%86%E5%90%91%E4%B8%8E%E4%BA%8C%E8%BF%9B%E5%88%B6--26.10.20/007-8eca4c9137.png" title="点击看大图"><img src="../../../assets/images/%E4%BA%A7%E4%B8%9A%E7%8F%AD%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0--%E9%80%86%E5%90%91%E4%B8%8E%E4%BA%8C%E8%BF%9B%E5%88%B6--26.10.20/007-8eca4c9137.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>只分配了0x10的空间，但是允许输入0x64的字节</p>
 <p>简单构造payload：</p>
 <p>payload = b"a" <em> 0x10 + b"b" </em> 0x8 +p64(ret) + p64(backdoor)</p>
 <p>继续找backdoor的位置</p>
 <p>侧边栏找到_system</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792480740775-a36d7fd5-5258-49ba-a659-a44e90f74dfd.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792480740775-a36d7fd5-5258-49ba-a659-a44e90f74dfd.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../../assets/images/%E4%BA%A7%E4%B8%9A%E7%8F%AD%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0--%E9%80%86%E5%90%91%E4%B8%8E%E4%BA%8C%E8%BF%9B%E5%88%B6--26.10.20/008-42f3a04a03.png" title="点击看大图"><img src="../../../assets/images/%E4%BA%A7%E4%B8%9A%E7%8F%AD%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0--%E9%80%86%E5%90%91%E4%B8%8E%E4%BA%8C%E8%BF%9B%E5%88%B6--26.10.20/008-42f3a04a03.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>这里交叉引用</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792480757392-22879c0c-b899-46c1-a4ce-ce2e405b5e36.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792480757392-22879c0c-b899-46c1-a4ce-ce2e405b5e36.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../../assets/images/%E4%BA%A7%E4%B8%9A%E7%8F%AD%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0--%E9%80%86%E5%90%91%E4%B8%8E%E4%BA%8C%E8%BF%9B%E5%88%B6--26.10.20/009-124744b956.png" title="点击看大图"><img src="../../../assets/images/%E4%BA%A7%E4%B8%9A%E7%8F%AD%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0--%E9%80%86%E5%90%91%E4%B8%8E%E4%BA%8C%E8%BF%9B%E5%88%B6--26.10.20/009-124744b956.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>点击system函数按x进行交叉引用</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792480865849-2998aa9c-36e6-4b11-aafb-c9edaac81690.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792480865849-2998aa9c-36e6-4b11-aafb-c9edaac81690.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../../assets/images/%E4%BA%A7%E4%B8%9A%E7%8F%AD%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0--%E9%80%86%E5%90%91%E4%B8%8E%E4%BA%8C%E8%BF%9B%E5%88%B6--26.10.20/010-905001cc13.png" title="点击看大图"><img src="../../../assets/images/%E4%BA%A7%E4%B8%9A%E7%8F%AD%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0--%E9%80%86%E5%90%91%E4%B8%8E%E4%BA%8C%E8%BF%9B%E5%88%B6--26.10.20/010-905001cc13.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>进入后门函数的位置</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792480892414-37f0e9d1-cc0e-4cd8-b635-be15f64210ec.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792480892414-37f0e9d1-cc0e-4cd8-b635-be15f64210ec.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../../assets/images/%E4%BA%A7%E4%B8%9A%E7%8F%AD%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0--%E9%80%86%E5%90%91%E4%B8%8E%E4%BA%8C%E8%BF%9B%E5%88%B6--26.10.20/011-31c5541edb.png" title="点击看大图"><img src="../../../assets/images/%E4%BA%A7%E4%B8%9A%E7%8F%AD%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0--%E9%80%86%E5%90%91%E4%B8%8E%E4%BA%8C%E8%BF%9B%E5%88%B6--26.10.20/011-31c5541edb.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>依次按tab和空格</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792480938463-63e99900-5bec-4391-943d-bfb30b91c732.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792480938463-63e99900-5bec-4391-943d-bfb30b91c732.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../../assets/images/%E4%BA%A7%E4%B8%9A%E7%8F%AD%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0--%E9%80%86%E5%90%91%E4%B8%8E%E4%BA%8C%E8%BF%9B%E5%88%B6--26.10.20/012-369f6d8232.png" title="点击看大图"><img src="../../../assets/images/%E4%BA%A7%E4%B8%9A%E7%8F%AD%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0--%E9%80%86%E5%90%91%E4%B8%8E%E4%BA%8C%E8%BF%9B%E5%88%B6--26.10.20/012-369f6d8232.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>得到位置</p>
 <p>构造：backdoor = 0x4005B6</p>
 <p>随便找一个retn的位置</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792480983491-d2e3cf3b-7219-4d99-bb8f-f7f0b945c4a6.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792480983491-d2e3cf3b-7219-4d99-bb8f-f7f0b945c4a6.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../../assets/images/%E4%BA%A7%E4%B8%9A%E7%8F%AD%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0--%E9%80%86%E5%90%91%E4%B8%8E%E4%BA%8C%E8%BF%9B%E5%88%B6--26.10.20/013-1d19b0bcbc.png" title="点击看大图"><img src="../../../assets/images/%E4%BA%A7%E4%B8%9A%E7%8F%AD%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0--%E9%80%86%E5%90%91%E4%B8%8E%E4%BA%8C%E8%BF%9B%E5%88%B6--26.10.20/013-1d19b0bcbc.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>构造：ret=0x4005F6</p>
 <p>构造脚本：</p>
 <pre data-lang="python"><code>from pwn import *
@@ -139,29 +139,29 @@ io.interactive()
 </code></pre>
 <h2 id="s2">Re or pwn</h2>
 <p>main函数：</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792481817005-07f0a91c-eb40-4306-90dc-ad72a128ef88.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792481817005-07f0a91c-eb40-4306-90dc-ad72a128ef88.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../../assets/images/%E4%BA%A7%E4%B8%9A%E7%8F%AD%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0--%E9%80%86%E5%90%91%E4%B8%8E%E4%BA%8C%E8%BF%9B%E5%88%B6--26.10.20/014-5c6d5336c9.png" title="点击看大图"><img src="../../../assets/images/%E4%BA%A7%E4%B8%9A%E7%8F%AD%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0--%E9%80%86%E5%90%91%E4%B8%8E%E4%BA%8C%E8%BF%9B%E5%88%B6--26.10.20/014-5c6d5336c9.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>get函数不限制长度（一定存在栈溢出）（scanf也是）</p>
 <p>system函数直接执行我们输入的a，我们可以直接用/bin/sh进shell</p>
 <p>看fun函数内容</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792481976801-352ceac8-ac8f-436b-9349-b6e851527325.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792481976801-352ceac8-ac8f-436b-9349-b6e851527325.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../../assets/images/%E4%BA%A7%E4%B8%9A%E7%8F%AD%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0--%E9%80%86%E5%90%91%E4%B8%8E%E4%BA%8C%E8%BF%9B%E5%88%B6--26.10.20/015-a475d49c27.png" title="点击看大图"><img src="../../../assets/images/%E4%BA%A7%E4%B8%9A%E7%8F%AD%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0--%E9%80%86%E5%90%91%E4%B8%8E%E4%BA%8C%E8%BF%9B%E5%88%B6--26.10.20/015-a475d49c27.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>这里的代码的作用是让字符串反转</p>
 <p>用nc连接远程靶机</p>
 <p>用hs/nib/进入shell</p>
 <p>然后cat flag</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792482226704-51324e67-77d7-4fa9-a846-39f4965f1a00.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792482226704-51324e67-77d7-4fa9-a846-39f4965f1a00.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../../assets/images/%E4%BA%A7%E4%B8%9A%E7%8F%AD%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0--%E9%80%86%E5%90%91%E4%B8%8E%E4%BA%8C%E8%BF%9B%E5%88%B6--26.10.20/016-f1f1c6ff20.png" title="点击看大图"><img src="../../../assets/images/%E4%BA%A7%E4%B8%9A%E7%8F%AD%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0--%E9%80%86%E5%90%91%E4%B8%8E%E4%BA%8C%E8%BF%9B%E5%88%B6--26.10.20/016-f1f1c6ff20.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>NSSCTF{e866232d-a17e-49b7-b213-40de5349d135}</p>
 <h2 id="s3">华北PWN1</h2>
 <p>main函数</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792484149010-6246349e-f13a-41b3-9240-ad70b574a620.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792484149010-6246349e-f13a-41b3-9240-ad70b574a620.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../../assets/images/%E4%BA%A7%E4%B8%9A%E7%8F%AD%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0--%E9%80%86%E5%90%91%E4%B8%8E%E4%BA%8C%E8%BF%9B%E5%88%B6--26.10.20/017-949bb2b44a.png" title="点击看大图"><img src="../../../assets/images/%E4%BA%A7%E4%B8%9A%E7%8F%AD%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0--%E9%80%86%E5%90%91%E4%B8%8E%E4%BA%8C%E8%BF%9B%E5%88%B6--26.10.20/017-949bb2b44a.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>func函数</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792484166037-74df04b1-3b44-4b05-9d33-679234cd857d.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792484166037-74df04b1-3b44-4b05-9d33-679234cd857d.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../../assets/images/%E4%BA%A7%E4%B8%9A%E7%8F%AD%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0--%E9%80%86%E5%90%91%E4%B8%8E%E4%BA%8C%E8%BF%9B%E5%88%B6--26.10.20/018-150fc8aa5a.png" title="点击看大图"><img src="../../../assets/images/%E4%BA%A7%E4%B8%9A%E7%8F%AD%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0--%E9%80%86%E5%90%91%E4%B8%8E%E4%BA%8C%E8%BF%9B%E5%88%B6--26.10.20/018-150fc8aa5a.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>关键：gets(v1)</p>
 <p>system("cat /flag")</p>
 <p>rbp-30h</p>
 <p>构造payload：</p>
 <p>payload = b"a" <em> 0x30 + b"b" </em> 0x8 + p64(backdoor)</p>
 <p>bacakdoor的值用cat /flag所在位置</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792484270980-4875cc12-1369-4ff0-b886-ddd740f16dd2.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792484270980-4875cc12-1369-4ff0-b886-ddd740f16dd2.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../../assets/images/%E4%BA%A7%E4%B8%9A%E7%8F%AD%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0--%E9%80%86%E5%90%91%E4%B8%8E%E4%BA%8C%E8%BF%9B%E5%88%B6--26.10.20/019-03dd2bbec0.png" title="点击看大图"><img src="../../../assets/images/%E4%BA%A7%E4%B8%9A%E7%8F%AD%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0--%E9%80%86%E5%90%91%E4%B8%8E%E4%BA%8C%E8%BF%9B%E5%88%B6--26.10.20/019-03dd2bbec0.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>即0x4006BE</p>
 <p>其中gets 需要换行</p>
 <p>故send换成sendline</p>
@@ -181,7 +181,7 @@ io.sendline(payload)
 io.interactive()
 </code></pre>
 <p>运行脚本</p>
-<p><a class="fig" href="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792484559422-4b6396e1-c521-4fd5-839e-1b3e638a5160.png" title="点击看大图"><img src="https://cdn.nlark.com/yuque/0/2026/png/72015148/1792484559422-4b6396e1-c521-4fd5-839e-1b3e638a5160.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../../../assets/images/%E4%BA%A7%E4%B8%9A%E7%8F%AD%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0--%E9%80%86%E5%90%91%E4%B8%8E%E4%BA%8C%E8%BF%9B%E5%88%B6--26.10.20/020-c7d2b3e1f7.png" title="点击看大图"><img src="../../../assets/images/%E4%BA%A7%E4%B8%9A%E7%8F%AD%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0--%E9%80%86%E5%90%91%E4%B8%8E%E4%BA%8C%E8%BF%9B%E5%88%B6--26.10.20/020-c7d2b3e1f7.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
       </div>
 
       <div class="post-tags">
