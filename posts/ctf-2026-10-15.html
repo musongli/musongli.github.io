@@ -65,9 +65,9 @@
       <div class="prose">
 <h2 id="s1">九连环</h2>
 <p>拿到附件：</p>
-<p><a class="fig" href="../../assets/images/CTF2--26.10.15-misc/001-908bd7174f.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.15-misc/001-908bd7174f.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/CTF2--26.10.15-misc/001-908bd7174f.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.15-misc/001-908bd7174f.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>用恒烈扫出来发现有附加文件</p>
-<p><a class="fig" href="../../assets/images/CTF2--26.10.15-misc/002-9c87ea6f39.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.15-misc/002-9c87ea6f39.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/CTF2--26.10.15-misc/002-9c87ea6f39.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.15-misc/002-9c87ea6f39.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>用foremost分离文件</p>
 <p>得到一个压缩包</p>
 <p>提示要密码，zip文件，猜测伪加密</p>
@@ -81,7 +81,7 @@
 <p>这个就是密码</p>
 <p>解密qwe.zip文件</p>
 <p>得到flag</p>
-<p><a class="fig" href="../../assets/images/CTF2--26.10.15-misc/003-67a9dfba59.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.15-misc/003-67a9dfba59.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/CTF2--26.10.15-misc/003-67a9dfba59.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.15-misc/003-67a9dfba59.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>flag{1RTo8w@&amp;4nK@z*XL}</p>
 <h2 id="s2">菜刀666</h2>
 <p>附件是流量包</p>
@@ -89,13 +89,13 @@
 <p>用foremost提取出一个压缩包</p>
 <p>wireshark过滤post请求：</p>
 <p>http.request.method==POST（写wireshark过滤语句好麻烦，这个语句我直接收藏了）</p>
-<p><a class="fig" href="../../assets/images/CTF2--26.10.15-misc/004-0d407581db.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.15-misc/004-0d407581db.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/CTF2--26.10.15-misc/004-0d407581db.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.15-misc/004-0d407581db.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>过滤发现有一个包特别大</p>
 <p>追踪http流发现</p>
-<p><a class="fig" href="../../assets/images/CTF2--26.10.15-misc/005-6ef7034841.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.15-misc/005-6ef7034841.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/CTF2--26.10.15-misc/005-6ef7034841.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.15-misc/005-6ef7034841.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>Z2有一大串16进制</p>
 <p>用工具还原出文件：</p>
-<p><a class="fig" href="../../assets/images/CTF2--26.10.15-misc/006-e2c26b1be7.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.15-misc/006-e2c26b1be7.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/CTF2--26.10.15-misc/006-e2c26b1be7.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.15-misc/006-e2c26b1be7.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>这是压缩包的密码</p>
 <p>得到</p>
 <p>flag{3OpWdJ-JP6FzK-koCMAK-VkfWBq-75Un2z}</p>
@@ -103,32 +103,32 @@
 <p>提示：</p>
 <p>深夜里，Hack偷偷的潜入了某公司的内网，趁着深夜偷走了公司的秘密文件，公司的网络管理员通过通过监控工具成功的截取Hack入侵时数据流量，但是却无法分析出Hack到底偷走了什么机密文件，你能帮帮管理员分析出Hack到底偷走了什么机密文件吗？ 注意：得到的 flag 请包上 flag{} 提交</p>
 <p>拿到流量包先用foremost分离出压缩包</p>
-<p><a class="fig" href="../../assets/images/CTF2--26.10.15-misc/007-08845f80f3.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.15-misc/007-08845f80f3.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/CTF2--26.10.15-misc/007-08845f80f3.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.15-misc/007-08845f80f3.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>设置了密码，先爆破，</p>
-<p><a class="fig" href="../../assets/images/CTF2--26.10.15-misc/008-a15ce0c957.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.15-misc/008-a15ce0c957.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/CTF2--26.10.15-misc/008-a15ce0c957.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.15-misc/008-a15ce0c957.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>四位数字密码</p>
 <p>1903</p>
 <p>文件内容：</p>
 <p>flag{d72e5a671aa50fa5f400e5d10eedeaa5}</p>
-<p><a class="fig" href="../../assets/images/CTF2--26.10.15-misc/009-45664103ad.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.15-misc/009-45664103ad.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/CTF2--26.10.15-misc/009-45664103ad.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.15-misc/009-45664103ad.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <h2 id="s4">神秘龙卷风</h2>
 <p>提示：</p>
 <p>神秘龙卷风转转转，科学家用四位数字为它命名，但是发现解密后居然是一串外星人代码！！好可怕！ 注意：得到的 flag 请包上 flag{} 提交</p>
 <p>附件是一个rar压缩包，尝试爆破：</p>
-<p><a class="fig" href="../../assets/images/CTF2--26.10.15-misc/010-6f89964f0d.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.15-misc/010-6f89964f0d.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/CTF2--26.10.15-misc/010-6f89964f0d.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.15-misc/010-6f89964f0d.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>密码：5463</p>
 <p>里面有……龙卷风</p>
-<p><a class="fig" href="../../assets/images/CTF2--26.10.15-misc/011-84c3ed087c.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.15-misc/011-84c3ed087c.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/CTF2--26.10.15-misc/011-84c3ed087c.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.15-misc/011-84c3ed087c.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>一把梭：</p>
-<p><a class="fig" href="../../assets/images/CTF2--26.10.15-misc/012-7ccd55f033.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.15-misc/012-7ccd55f033.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/CTF2--26.10.15-misc/012-7ccd55f033.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.15-misc/012-7ccd55f033.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>Brainfuck</p>
 <p>flag{e4bbef8bdf9743f8bf5b727a9f6332a8}</p>
 <h2 id="s5">面具下的flag</h2>
 <p>给了一张图片，foremost解出zip压缩包</p>
-<p><a class="fig" href="../../assets/images/CTF2--26.10.15-misc/013-57898c7356.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.15-misc/013-57898c7356.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/CTF2--26.10.15-misc/013-57898c7356.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.15-misc/013-57898c7356.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>打开显示要密码</p>
 <p>Zip伪加密</p>
-<p><a class="fig" href="../../assets/images/CTF2--26.10.15-misc/014-43c506bb1e.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.15-misc/014-43c506bb1e.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/CTF2--26.10.15-misc/014-43c506bb1e.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.15-misc/014-43c506bb1e.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>得到一个flag.vmdk</p>
 <p>VMDK 是 VMware 的虚拟磁盘格式，里面通常保存的是一整块虚拟硬盘的数据</p>
 <p>用7z解压</p>
@@ -136,77 +136,77 @@
 <p>指令：</p>
 <p>7z x flag.vmdk -o./</p>
 <p>得到两个文件夹</p>
-<p><a class="fig" href="../../assets/images/CTF2--26.10.15-misc/015-d94d8d83f4.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.15-misc/015-d94d8d83f4.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/CTF2--26.10.15-misc/015-d94d8d83f4.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.15-misc/015-d94d8d83f4.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>里面的文件：</p>
-<p><a class="fig" href="../../assets/images/CTF2--26.10.15-misc/016-edc609d0b2.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.15-misc/016-edc609d0b2.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
-<p><a class="fig" href="../../assets/images/CTF2--26.10.15-misc/017-f001a1fb78.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.15-misc/017-f001a1fb78.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/CTF2--26.10.15-misc/016-edc609d0b2.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.15-misc/016-edc609d0b2.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/CTF2--26.10.15-misc/017-f001a1fb78.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.15-misc/017-f001a1fb78.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>解密：</p>
 <p>第一个：</p>
-<p><a class="fig" href="../../assets/images/CTF2--26.10.15-misc/018-052c8958dc.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.15-misc/018-052c8958dc.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/CTF2--26.10.15-misc/018-052c8958dc.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.15-misc/018-052c8958dc.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>flag{N7F5_AD5</p>
-<p><a class="fig" href="../../assets/images/CTF2--26.10.15-misc/019-d33eaa2071.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.15-misc/019-d33eaa2071.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/CTF2--26.10.15-misc/019-d33eaa2071.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.15-misc/019-d33eaa2071.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>_i5_funny!}</p>
 <p>拼接：flag{N7F5_AD5_i5_funny!}</p>
 <h2 id="s6">greatescape</h2>
 <p>打开流量包发现</p>
-<p><a class="fig" href="../../assets/images/CTF2--26.10.15-misc/020-b3e53fa8ac.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.15-misc/020-b3e53fa8ac.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/CTF2--26.10.15-misc/020-b3e53fa8ac.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.15-misc/020-b3e53fa8ac.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>有大量TLS流量</p>
 <p>说明这个抓包文件里存在 TLS 加密通信</p>
 <p>TLS 是 <strong>Transport Layer Security</strong>，中文叫 <strong>传输层安全协议</strong>。</p>
 <p><strong>TLS </strong><strong>是一套让两个程序在网络上安全通信的规则，主要用来加密数据、验证对方身份、保证数据没被篡改</strong></p>
 <p>尝试找出TLS密钥</p>
 <p>过滤ftp发现有一份包中有一个ssc.ksy</p>
-<p><a class="fig" href="../../assets/images/CTF2--26.10.15-misc/021-9a0c55cfbd.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.15-misc/021-9a0c55cfbd.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/CTF2--26.10.15-misc/021-9a0c55cfbd.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.15-misc/021-9a0c55cfbd.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>追踪：</p>
-<p><a class="fig" href="../../assets/images/CTF2--26.10.15-misc/022-7904f91a20.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.15-misc/022-7904f91a20.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
-<p><a class="fig" href="../../assets/images/CTF2--26.10.15-misc/023-4360f1eb2d.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.15-misc/023-4360f1eb2d.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/CTF2--26.10.15-misc/022-7904f91a20.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.15-misc/022-7904f91a20.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/CTF2--26.10.15-misc/023-4360f1eb2d.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.15-misc/023-4360f1eb2d.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>此时是第18个tcp包</p>
 <p>猜测ssc.key文件在第19个包中</p>
 <p>tcp.stream eq 19</p>
 <p>得到ssc.key文件,另存为</p>
-<p><a class="fig" href="../../assets/images/CTF2--26.10.15-misc/024-1e66287a39.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.15-misc/024-1e66287a39.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/CTF2--26.10.15-misc/024-1e66287a39.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.15-misc/024-1e66287a39.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>要在wireshark里破解tls协议需要导入key</p>
 <p>位置在：编辑-&gt;首选项-&gt;protocols-&gt;TLS</p>
 <p>应用之后就能找flag了</p>
 <p>http contains "FLAG"</p>
-<p><a class="fig" href="../../assets/images/CTF2--26.10.15-misc/025-cf651607c9.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.15-misc/025-cf651607c9.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/CTF2--26.10.15-misc/025-cf651607c9.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.15-misc/025-cf651607c9.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>得到flag</p>
 <p>Flag{OkThatWasWay2Easy}</p>
 <h2 id="s7">后门查杀</h2>
 <p>题目提示</p>
 <p>小白的网站被小黑攻击了，并且上传了Webshell，你能帮小白找到这个后门么？(Webshell中的密码(md5)即为答案)。 注意：得到的 flag 请包上 flag{} 提交</p>
 <p>刚刚解压的时候被火绒杀了</p>
-<p><a class="fig" href="../../assets/images/CTF2--26.10.15-misc/026-f33b4212d9.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.15-misc/026-f33b4212d9.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/CTF2--26.10.15-misc/026-f33b4212d9.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.15-misc/026-f33b4212d9.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>看到路径</p>
 <p>直接就能看到配置了</p>
-<p><a class="fig" href="../../assets/images/CTF2--26.10.15-misc/027-e771b895dd.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.15-misc/027-e771b895dd.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/CTF2--26.10.15-misc/027-e771b895dd.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.15-misc/027-e771b895dd.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>Flag{6ac45fb83b3bc355c024f5034b947dd3}</p>
 <h2 id="s8">qr</h2>
 <p>提示</p>
 <p>这是一个二维码，谁用谁知道！ 注意：得到的 flag 请包上 flag{} 提交</p>
 <p>扫码就有</p>
-<p><a class="fig" href="../../assets/images/CTF2--26.10.15-misc/028-2292ec3e6c.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.15-misc/028-2292ec3e6c.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/CTF2--26.10.15-misc/028-2292ec3e6c.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.15-misc/028-2292ec3e6c.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>flag{878865ce73370a4ce607d21ca01b5e59}</p>
 <h2 id="s9">john-in-the-middle</h2>
 <p>又是数据包</p>
 <p>用foremost解出来五张图片</p>
-<p><a class="fig" href="../../assets/images/CTF2--26.10.15-misc/029-a941851cd8.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.15-misc/029-a941851cd8.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/CTF2--26.10.15-misc/029-a941851cd8.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.15-misc/029-a941851cd8.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>Flag在第一张图片中</p>
-<p><a class="fig" href="../../assets/images/CTF2--26.10.15-misc/030-204bde72d2.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.15-misc/030-204bde72d2.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/CTF2--26.10.15-misc/030-204bde72d2.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.15-misc/030-204bde72d2.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>色盲测试来的</p>
 <p>费老大劲才看出来</p>
 <p>flag{J0hn_th3_Sn1ff3r}</p>
 <h2 id="s10">[BJDCTF2020]藏藏藏</h2>
 <p>附件内容：</p>
-<p><a class="fig" href="../../assets/images/CTF2--26.10.15-misc/031-86c13565c3.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.15-misc/031-86c13565c3.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/CTF2--26.10.15-misc/031-86c13565c3.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.15-misc/031-86c13565c3.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>猜测藏藏藏.jpg内藏了压缩包</p>
 <p>用foremost解出zip压缩包</p>
 <p>解压有一个word文件</p>
-<p><a class="fig" href="../../assets/images/CTF2--26.10.15-misc/032-5526b309db.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.15-misc/032-5526b309db.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/CTF2--26.10.15-misc/032-5526b309db.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.15-misc/032-5526b309db.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>里面是二维码</p>
-<p><a class="fig" href="../../assets/images/CTF2--26.10.15-misc/033-36a9a313d8.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.15-misc/033-36a9a313d8.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/CTF2--26.10.15-misc/033-36a9a313d8.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.15-misc/033-36a9a313d8.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>扫码得到</p>
-<p><a class="fig" href="../../assets/images/CTF2--26.10.15-misc/034-fd65e51d4e.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.15-misc/034-fd65e51d4e.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/CTF2--26.10.15-misc/034-fd65e51d4e.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.15-misc/034-fd65e51d4e.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>flag{you are the best!}</p>
       </div>
 

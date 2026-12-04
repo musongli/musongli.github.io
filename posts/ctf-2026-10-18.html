@@ -66,14 +66,14 @@
 <h3 id="s2">[VNCTF2023]象棋王子</h3>
 <p>之前做过</p>
 <p>无法右键，f12+禁用js查看源码</p>
-<p><a class="fig" href="../../assets/images/CTF2--26.10.18-misc-web/001-db1a639859.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.18-misc-web/001-db1a639859.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/CTF2--26.10.18-misc-web/001-db1a639859.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.18-misc-web/001-db1a639859.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>依次查看js</p>
 <p>发现flay.js有奇怪的编码</p>
-<p><a class="fig" href="../../assets/images/CTF2--26.10.18-misc-web/002-1e26dc6303.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.18-misc-web/002-1e26dc6303.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/CTF2--26.10.18-misc-web/002-1e26dc6303.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.18-misc-web/002-1e26dc6303.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>Jsfucck</p>
 <p>可以复制到编码工具里解码，之后会有个弹窗</p>
 <p>弹窗里就是flag</p>
-<p><a class="fig" href="../../assets/images/CTF2--26.10.18-misc-web/003-77a525ca51.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.18-misc-web/003-77a525ca51.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/CTF2--26.10.18-misc-web/003-77a525ca51.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.18-misc-web/003-77a525ca51.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>flag{w3lc0m3_t0_VNCTF_2023~~~}</p>
 <h3 id="s3">[ZJCTF 2019]NiZhuanSiWei</h3>
 <p>flag{93a59a6b-52fe-4555-89fe-f2afead729d8}</p>
@@ -104,15 +104,15 @@ else{
 <p>用data伪协议</p>
 <p>?text=data://text/plain,welcome to the zjctf</p>
 <p>回显加粗字体的welcome to zhe zjctf</p>
-<p><a class="fig" href="../../assets/images/CTF2--26.10.18-misc-web/004-27b74eb6da.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.18-misc-web/004-27b74eb6da.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/CTF2--26.10.18-misc-web/004-27b74eb6da.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.18-misc-web/004-27b74eb6da.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>说明成功了，看下一个语句，下一个语句很简单，要我们不包含flag</p>
 <p>旁边还提示了useless.php</p>
 <p>先尝试&amp;file=flag</p>
 <p>返回not now！</p>
-<p><a class="fig" href="../../assets/images/CTF2--26.10.18-misc-web/005-ab91c1ea22.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.18-misc-web/005-ab91c1ea22.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/CTF2--26.10.18-misc-web/005-ab91c1ea22.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.18-misc-web/005-ab91c1ea22.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>构造&amp;file=useless.php就没有内容，但是同时也没其他内容，用php://filter协议读一下</p>
 <p>&amp;file=php://filter/convert.base64-encode/resource=useless.php</p>
-<p><a class="fig" href="../../assets/images/CTF2--26.10.18-misc-web/006-b081895d62.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.18-misc-web/006-b081895d62.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/CTF2--26.10.18-misc-web/006-b081895d62.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.18-misc-web/006-b081895d62.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>Base64拿去解码</p>
 <p>解出来源码：</p>
 <pre data-lang="php"><code>&lt;?php
@@ -131,7 +131,7 @@ else{
 <p>但是这题里面就一个class可以不用嵌套</p>
 <p>因为在外层的源码，也就是index.php存在这样一条php</p>
 <p>echo $password;</p>
-<p><a class="fig" href="../../assets/images/CTF2--26.10.18-misc-web/007-46a8a3823a.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.18-misc-web/007-46a8a3823a.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/CTF2--26.10.18-misc-web/007-46a8a3823a.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.18-misc-web/007-46a8a3823a.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>echo 一个对象，PHP 会自动把它当字符串处理</p>
 <p>当对象被当字符串处理时，<strong>自动触发该对象的 </strong>__toString()</p>
 <p>直接</p>
@@ -141,7 +141,7 @@ else{
 <p>完整payload：</p>
 <p>?text=data://text/plain,welcome%20to%20the%20zjctf&amp;file=useless.php&amp;password=O:4:"Flag":1:{s:4:"file";s:8:"flag.php";}</p>
 <p>查看源码</p>
-<p><a class="fig" href="../../assets/images/CTF2--26.10.18-misc-web/008-e24b1dca76.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.18-misc-web/008-e24b1dca76.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/CTF2--26.10.18-misc-web/008-e24b1dca76.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.18-misc-web/008-e24b1dca76.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>CTF2{93a59a6b-52fe-4555-89fe-f2afead729d8}</p>
 <h2 id="s4">MISC</h2>
 <h3 id="s5">[HBNIS2018]excel破解</h3>
@@ -149,20 +149,20 @@ else{
 <p>试图打卡发现要密码</p>
 <p>用ue先看一眼</p>
 <p>查找flag</p>
-<p><a class="fig" href="../../assets/images/CTF2--26.10.18-misc-web/009-def59eb483.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.18-misc-web/009-def59eb483.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/CTF2--26.10.18-misc-web/009-def59eb483.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.18-misc-web/009-def59eb483.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>还有一把梭：</p>
-<p><a class="fig" href="../../assets/images/CTF2--26.10.18-misc-web/010-734ff2270e.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.18-misc-web/010-734ff2270e.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/CTF2--26.10.18-misc-web/010-734ff2270e.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.18-misc-web/010-734ff2270e.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>CTF{office_easy_cracked}</p>
 <h3 id="s6">[BJDCTF2020]鸡你太美</h3>
 <p>给了两个gif附件</p>
-<p><a class="fig" href="../../assets/images/CTF2--26.10.18-misc-web/011-68eea59525.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.18-misc-web/011-68eea59525.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/CTF2--26.10.18-misc-web/011-68eea59525.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.18-misc-web/011-68eea59525.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>但其中一个损坏</p>
 <p>用foremost也解不出内容</p>
 <p>拖到工具里</p>
-<p><a class="fig" href="../../assets/images/CTF2--26.10.18-misc-web/012-989b62a3f1.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.18-misc-web/012-989b62a3f1.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/CTF2--26.10.18-misc-web/012-989b62a3f1.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.18-misc-web/012-989b62a3f1.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>修复文件头</p>
 <p>得到新的gif</p>
-<p><a class="fig" href="../../assets/images/CTF2--26.10.18-misc-web/013-9dd0196925.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.18-misc-web/013-9dd0196925.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/CTF2--26.10.18-misc-web/013-9dd0196925.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.18-misc-web/013-9dd0196925.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>flag{zhi_yin_you_are_beautiful}</p>
 <h3 id="s7">百里挑一</h3>
 <p>提示：</p>
@@ -172,27 +172,27 @@ else{
 <p>原来wireshark还能导出</p>
 <p>文件&gt;导出对象&gt;HTTP</p>
 <p>就能把图片全部导出了</p>
-<p><a class="fig" href="../../assets/images/CTF2--26.10.18-misc-web/014-3aca085286.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.18-misc-web/014-3aca085286.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/CTF2--26.10.18-misc-web/014-3aca085286.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.18-misc-web/014-3aca085286.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>然后居然还能直接找flag字段</p>
-<p><a class="fig" href="../../assets/images/CTF2--26.10.18-misc-web/015-872eba7651.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.18-misc-web/015-872eba7651.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/CTF2--26.10.18-misc-web/015-872eba7651.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.18-misc-web/015-872eba7651.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>点中间这个放大镜</p>
 <p>选分组字节流找字符串flag</p>
-<p><a class="fig" href="../../assets/images/CTF2--26.10.18-misc-web/016-58137c7a75.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.18-misc-web/016-58137c7a75.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/CTF2--26.10.18-misc-web/016-58137c7a75.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.18-misc-web/016-58137c7a75.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>就能找到flag</p>
 <p>但这似乎只有一半</p>
 <p>flag{ae58d0408e26e8f</p>
 <p>然后查找exif</p>
-<p><a class="fig" href="../../assets/images/CTF2--26.10.18-misc-web/017-81a66c32a4.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.18-misc-web/017-81a66c32a4.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/CTF2--26.10.18-misc-web/017-81a66c32a4.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.18-misc-web/017-81a66c32a4.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>追踪流</p>
 <p>就有下一半部分</p>
-<p><a class="fig" href="../../assets/images/CTF2--26.10.18-misc-web/018-4af8d3ffc0.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.18-misc-web/018-4af8d3ffc0.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/CTF2--26.10.18-misc-web/018-4af8d3ffc0.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.18-misc-web/018-4af8d3ffc0.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>26a3c0589d23edeec}</p>
 <p>查找第一半部分可以用exiftool，kali上自带的</p>
-<p><a class="fig" href="../../assets/images/CTF2--26.10.18-misc-web/019-6807717154.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.18-misc-web/019-6807717154.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/CTF2--26.10.18-misc-web/019-6807717154.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.18-misc-web/019-6807717154.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>能更快解出</p>
 <p>flag{ae58d0408e26e8f</p>
 <p>用ai给自己写了一个脚本，拖入文件夹就能直接进行寻找exif</p>
-<p><a class="fig" href="../../assets/images/CTF2--26.10.18-misc-web/020-c424c3278b.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.18-misc-web/020-c424c3278b.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/CTF2--26.10.18-misc-web/020-c424c3278b.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.18-misc-web/020-c424c3278b.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>后来发现过滤exif找到的两个包就能顺着找到上下两个flag</p>
 <p>Exif\0\0 是 JPEG APP1 段的固定开头</p>
 <p>所以搜 Exif 就能定位到“带 EXIF 的 JPEG”所在的包</p>
@@ -206,7 +206,7 @@ else{
 <p>但是对于<strong>碎片化、文件头损坏、需要</strong><strong>“</strong><strong>尽力恢复</strong><strong>”</strong><strong>单个传统文件</strong>的场景，foremost 有时反而更合适。</p>
 <p>对于这题可以用binwalk</p>
 <p>binwalk -e BitcoinPay.png  </p>
-<p><a class="fig" href="../../assets/images/CTF2--26.10.18-misc-web/021-4f2ed75aca.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.18-misc-web/021-4f2ed75aca.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/CTF2--26.10.18-misc-web/021-4f2ed75aca.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.18-misc-web/021-4f2ed75aca.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>这题给的二维码扫出来没东西，可以用binwalk分解</p>
 <p>文件名特别长的那个压缩包要密码，encode.txt里是一串base64</p>
 <p>YXNkZmdoamtsMTIzNDU2Nzg5MA==</p>
@@ -217,46 +217,46 @@ else{
 <p>再看一下flag.doc</p>
 <p>内容是很长一段base64</p>
 <p>多次解码：</p>
-<p><a class="fig" href="../../assets/images/CTF2--26.10.18-misc-web/022-a65c382d0a.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.18-misc-web/022-a65c382d0a.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/CTF2--26.10.18-misc-web/022-a65c382d0a.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.18-misc-web/022-a65c382d0a.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>得到可读字段：comEON_YOuAreSOSoS0great</p>
 <p>这个是18394.rar的密码</p>
 <p>解出来一个音频，用audacity查看</p>
-<p><a class="fig" href="../../assets/images/CTF2--26.10.18-misc-web/023-44f4adac32.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.18-misc-web/023-44f4adac32.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/CTF2--26.10.18-misc-web/023-44f4adac32.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.18-misc-web/023-44f4adac32.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>里面有长长短短的音频，猜测是摩斯电码</p>
 <p>解出：</p>
-<p><a class="fig" href="../../assets/images/CTF2--26.10.18-misc-web/024-3f51928389.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.18-misc-web/024-3f51928389.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/CTF2--26.10.18-misc-web/024-3f51928389.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.18-misc-web/024-3f51928389.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>morseisveryveryeasy</p>
 <h3 id="s9">喵喵喵</h3>
 <p>提示</p>
 <p>喵喵喵，扫一扫 注意：得到的 flag 请包上 flag{} 提交</p>
 <p>只做到 发现rgb通道有数据，处理半天发现没用，看了wp发现原来可以选择通道顺序，长知识了</p>
 <p>用stegsolve打开</p>
-<p><a class="fig" href="../../assets/images/CTF2--26.10.18-misc-web/025-cd976c519c.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.18-misc-web/025-cd976c519c.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/CTF2--26.10.18-misc-web/025-cd976c519c.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.18-misc-web/025-cd976c519c.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>观察到rgb通道有内容</p>
 <p>预览一下确实有内容，但是乱码</p>
-<p><a class="fig" href="../../assets/images/CTF2--26.10.18-misc-web/026-90d4f94931.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.18-misc-web/026-90d4f94931.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/CTF2--26.10.18-misc-web/026-90d4f94931.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.18-misc-web/026-90d4f94931.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>可以在这里选择通道顺序</p>
-<p><a class="fig" href="../../assets/images/CTF2--26.10.18-misc-web/027-3ff482faa7.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.18-misc-web/027-3ff482faa7.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/CTF2--26.10.18-misc-web/027-3ff482faa7.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.18-misc-web/027-3ff482faa7.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>选择BGR</p>
 <p>发现png文件头</p>
-<p><a class="fig" href="../../assets/images/CTF2--26.10.18-misc-web/028-a4cc4a63ab.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.18-misc-web/028-a4cc4a63ab.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/CTF2--26.10.18-misc-web/028-a4cc4a63ab.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.18-misc-web/028-a4cc4a63ab.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>直接savebin保存为flag.png发现打不开</p>
 <p>丢到文件头修复工具（或者自己修复）</p>
-<p><a class="fig" href="../../assets/images/CTF2--26.10.18-misc-web/029-355c535d37.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.18-misc-web/029-355c535d37.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/CTF2--26.10.18-misc-web/029-355c535d37.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.18-misc-web/029-355c535d37.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>发现存在两字节的多余数据，用工具删除数据并保存</p>
-<p><a class="fig" href="../../assets/images/CTF2--26.10.18-misc-web/030-648d568566.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.18-misc-web/030-648d568566.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/CTF2--26.10.18-misc-web/030-648d568566.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.18-misc-web/030-648d568566.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>发现是只有一半内容</p>
-<p><a class="fig" href="../../assets/images/CTF2--26.10.18-misc-web/031-beb09786ce.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.18-misc-web/031-beb09786ce.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/CTF2--26.10.18-misc-web/031-beb09786ce.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.18-misc-web/031-beb09786ce.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>猜测是改宽高了</p>
 <p>丢到imagestrike</p>
-<p><a class="fig" href="../../assets/images/CTF2--26.10.18-misc-web/032-288bfdd078.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.18-misc-web/032-288bfdd078.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/CTF2--26.10.18-misc-web/032-288bfdd078.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.18-misc-web/032-288bfdd078.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>Qr扫码</p>
-<p><a class="fig" href="../../assets/images/CTF2--26.10.18-misc-web/033-8e81ba4b53.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.18-misc-web/033-8e81ba4b53.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/CTF2--26.10.18-misc-web/033-8e81ba4b53.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.18-misc-web/033-8e81ba4b53.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>什么玩意</p>
 <p><a href="https://pan.baidu.com/s/1pLT2J4f" target="_blank" rel="noopener">https://pan.baidu.com/s/1pLT2J4f</a></p>
 <p>百度网盘？</p>
-<p><a class="fig" href="../../assets/images/CTF2--26.10.18-misc-web/034-56847c4390.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.18-misc-web/034-56847c4390.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
-<p><a class="fig" href="../../assets/images/CTF2--26.10.18-misc-web/035-bd5829e975.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.18-misc-web/035-bd5829e975.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/CTF2--26.10.18-misc-web/034-56847c4390.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.18-misc-web/034-56847c4390.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/CTF2--26.10.18-misc-web/035-bd5829e975.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.18-misc-web/035-bd5829e975.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>逗我呢</p>
 <p>文件大小好像不对，文件夹4b</p>
 <p>Flag.txt只有1b</p>
@@ -265,15 +265,15 @@ else{
 <p>用下面这个工具看</p>
 <p><a href="https://www.nirsoft.net/utils/alternate_data_streams.html" target="_blank" rel="noopener">AlternateStreamView - 查看/复制/删除NTFS备用数据流</a></p>
 <p>选择那个flag文件夹</p>
-<p><a class="fig" href="../../assets/images/CTF2--26.10.18-misc-web/036-5a14bd0234.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.18-misc-web/036-5a14bd0234.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/CTF2--26.10.18-misc-web/036-5a14bd0234.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.18-misc-web/036-5a14bd0234.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>因为隐藏数据在文件夹里面</p>
 <p>所以要用winrar把文件夹解压出来</p>
 <p>如上图发现里面还有一个pyc文件</p>
-<p><a class="fig" href="../../assets/images/CTF2--26.10.18-misc-web/037-b5b3fbed5b.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.18-misc-web/037-b5b3fbed5b.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/CTF2--26.10.18-misc-web/037-b5b3fbed5b.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.18-misc-web/037-b5b3fbed5b.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>这里第二个按钮就导出数据的</p>
 <p>选择文件夹和后缀就能提取出数据了</p>
 <p>提取到pyc文件</p>
-<p><a class="fig" href="../../assets/images/CTF2--26.10.18-misc-web/038-ea5443139e.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.18-misc-web/038-ea5443139e.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/CTF2--26.10.18-misc-web/038-ea5443139e.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.18-misc-web/038-ea5443139e.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>在线反编译pyc</p>
 <p><a href="https://tool.lu/pyc/" target="_blank" rel="noopener">python反编译 -在线工具</a></p>
 <p>反编译出来后面还要逆向？？？？</p>

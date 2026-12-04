@@ -62,28 +62,28 @@
 <h3 id="s2">[安洵杯 2019]easy_serialize_php</h3>
 <p>观察源代码</p>
 <p>发现可以看phpinfo</p>
-<p><a class="fig" href="../../assets/images/CTF2--26.10.26-web-crypto/001-b24fcb45e9.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.26-web-crypto/001-b24fcb45e9.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/CTF2--26.10.26-web-crypto/001-b24fcb45e9.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.26-web-crypto/001-b24fcb45e9.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>观察到有一个d0g3_f1ag.php文件</p>
-<p><a class="fig" href="../../assets/images/CTF2--26.10.26-web-crypto/002-ef88cd7089.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.26-web-crypto/002-ef88cd7089.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/CTF2--26.10.26-web-crypto/002-ef88cd7089.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.26-web-crypto/002-ef88cd7089.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>继续观察源代码，发现有反序列化的函数</p>
-<p><a class="fig" href="../../assets/images/CTF2--26.10.26-web-crypto/003-b92d742e24.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.26-web-crypto/003-b92d742e24.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/CTF2--26.10.26-web-crypto/003-b92d742e24.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.26-web-crypto/003-b92d742e24.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>这个serialize_info即从$_SESSION传过来的</p>
-<p><a class="fig" href="../../assets/images/CTF2--26.10.26-web-crypto/004-18f50ede81.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.26-web-crypto/004-18f50ede81.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/CTF2--26.10.26-web-crypto/004-18f50ede81.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.26-web-crypto/004-18f50ede81.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>这里接收了POST</p>
-<p><a class="fig" href="../../assets/images/CTF2--26.10.26-web-crypto/005-e86eb9d652.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.26-web-crypto/005-e86eb9d652.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/CTF2--26.10.26-web-crypto/005-e86eb9d652.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.26-web-crypto/005-e86eb9d652.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p><strong>extract($_POST) </strong><strong>为什么不写参数名？</strong></p>
 <p>因为 extract() 的设计初衷就是<strong>“</strong><strong>自动批量解包</strong><strong>”</strong>。</p>
 <ul><li>平时：$name = $_POST['name']; （只拿 name）</li><li>现在：extract($_POST); （把 $_POST 里<strong>所有</strong>的键值对，全部变成变量）</li></ul>
 <p><strong>为什么能用</strong><strong> _SESSION[user] </strong><strong>传参？</strong></p>
 <p>extract() 有一个强大的解析机制：如果你的参数名里带有 [ ]，它会自动帮你构建成一个数组。</p>
 <p>观察源代码发现$_SESSION有两个键值</p>
-<p><a class="fig" href="../../assets/images/CTF2--26.10.26-web-crypto/006-883496e751.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.26-web-crypto/006-883496e751.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/CTF2--26.10.26-web-crypto/006-883496e751.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.26-web-crypto/006-883496e751.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>继续观察源代码，发现有一个包含文件的函数</p>
-<p><a class="fig" href="../../assets/images/CTF2--26.10.26-web-crypto/007-3a716f9793.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.26-web-crypto/007-3a716f9793.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/CTF2--26.10.26-web-crypto/007-3a716f9793.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.26-web-crypto/007-3a716f9793.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>这里需要把img给base64</p>
 <p>但是没有修改img的地方，这里就要开始利用漏洞来进行反序列化逃逸</p>
 <p>观察到源代码的开头有对一些参数进行过滤</p>
-<p><a class="fig" href="../../assets/images/CTF2--26.10.26-web-crypto/008-9f97cf02f6.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.26-web-crypto/008-9f97cf02f6.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/CTF2--26.10.26-web-crypto/008-9f97cf02f6.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.26-web-crypto/008-9f97cf02f6.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p><strong>$filter = '/'.implode('|',$filter_arr).'/i';</strong></p>
 <p>这行代码有点绕，拆开看：</p>
 <ul><li>implode('|', $filter_arr)：把数组里的词用 |（代表“或”）连接起来。结果变成字符串："php|flag|php5|php4|fl1g"</li><li>在两边拼接 / 和 /i：变成 "/php|flag|php5|php4|fl1g/i"</li><li>这是一个标准的正则表达式。末尾的 i<strong>表示不区分大小写</strong>（不管你是 PHP、Flag 还是 fLaG，都会被抓出来）。</li></ul>
@@ -103,19 +103,19 @@
 <p>function的开头的“是为了让后面的内容识别为字符串</p>
 <p>猜测原本的参数是(23或24字符)</p>
 <p><strong>(user</strong><strong>的值</strong><strong>)";s:8:"function";s:(</strong><strong>数字</strong><strong>):(function</strong><strong>的值</strong><strong>)</strong></p>
-<p><a class="fig" href="../../assets/images/CTF2--26.10.26-web-crypto/009-95a4f3a133.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.26-web-crypto/009-95a4f3a133.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/CTF2--26.10.26-web-crypto/009-95a4f3a133.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.26-web-crypto/009-95a4f3a133.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>可以试试19</p>
 <p>即四个flag，一个php</p>
 <p>即</p>
 <p><strong>_SESSION[user]=flagflagflagflagflagphp&amp;_SESSION[function]=";s:3:"img";s:20:"ZDBnM19mMWFnLnBocA==";s:1:"1";s:1:"2";}</strong></p>
-<p><a class="fig" href="../../assets/images/CTF2--26.10.26-web-crypto/010-3f8c0b36f7.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.26-web-crypto/010-3f8c0b36f7.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/CTF2--26.10.26-web-crypto/010-3f8c0b36f7.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.26-web-crypto/010-3f8c0b36f7.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>显示flag在/d0g3_fllllllag</p>
 <p>（用hackbar看不到可以看看查看器里的内容）</p>
-<p><a class="fig" href="../../assets/images/CTF2--26.10.26-web-crypto/011-2abe3362f7.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.26-web-crypto/011-2abe3362f7.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/CTF2--26.10.26-web-crypto/011-2abe3362f7.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.26-web-crypto/011-2abe3362f7.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>接下里对这个文件名（/d0g3_fllllllag）进行base64</p>
 <p>L2QwZzNfZmxsbGxsbGFn</p>
 <p><strong>_SESSION[user]=flagflagflagflagflagphp&amp;_SESSION[function]=";s:3:"img";s:20:"L2QwZzNfZmxsbGxsbGFn";s:1:"1";s:1:"2";}</strong></p>
-<p><a class="fig" href="../../assets/images/CTF2--26.10.26-web-crypto/012-6af8deed1f.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.26-web-crypto/012-6af8deed1f.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/CTF2--26.10.26-web-crypto/012-6af8deed1f.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.26-web-crypto/012-6af8deed1f.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p><strong>CTF2{b6637eb4-d0ae-4d0d-8309-5bcf0c2f5017}</strong></p>
 <h2 id="s3">CRYPTO</h2>
 <h3 id="s4">Alice与Bob</h3>
@@ -124,11 +124,11 @@
 <p>对98554799767进行大整数分解</p>
 <p><a href="https://www.lddgo.net/math/decomposition-prime" target="_blank" rel="noopener">在线分解质因数工具</a></p>
 <p>分解</p>
-<p><a class="fig" href="../../assets/images/CTF2--26.10.26-web-crypto/013-8b0224d9b6.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.26-web-crypto/013-8b0224d9b6.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/CTF2--26.10.26-web-crypto/013-8b0224d9b6.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.26-web-crypto/013-8b0224d9b6.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>101999966233</p>
 <p>md5</p>
 <p>d450209323a847c8d01c6be47c81811a</p>
-<p><a class="fig" href="../../assets/images/CTF2--26.10.26-web-crypto/014-4c2ad94948.png" title="点击看大图"><img src="../../assets/images/CTF2--26.10.26-web-crypto/014-4c2ad94948.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
+<p><a class="fig" href="../assets/images/CTF2--26.10.26-web-crypto/014-4c2ad94948.png" title="点击看大图"><img src="../assets/images/CTF2--26.10.26-web-crypto/014-4c2ad94948.png" alt="" loading="lazy" onerror="this.parentNode.classList.add('broken');this.remove()"></a></p>
 <p>flag{ d450209323a847c8d01c6be47c81811a}</p>
 <h3 id="s5">robomunication</h3>
 <p>附件是音频</p>
